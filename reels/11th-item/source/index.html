@@ -1,0 +1,220 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=1080, height=1920" />
+<script src="vendor/gsap.min.js"></script>
+<style>
+@font-face { font-family: "KR"; font-weight: 700; src: url("fonts/lat-700.woff2") format("woff2"); unicode-range: U+0000-00FF, U+2000-206F, U+2190-21FF; }
+@font-face { font-family: "KR"; font-weight: 900; src: url("fonts/lat-900.woff2") format("woff2"); unicode-range: U+0000-00FF, U+2000-206F, U+2190-21FF; }
+@font-face { font-family: "KR"; font-weight: 700; src: url("fonts/kr-700.woff2") format("woff2"); }
+@font-face { font-family: "KR"; font-weight: 900; src: url("fonts/kr-900.woff2") format("woff2"); }
+:root { --gold:#ffd21f; --ink:#060606; --white:#ffffff; }
+* { margin:0; padding:0; box-sizing:border-box; }
+html, body { width:1080px; height:1920px; overflow:hidden; background:var(--ink); }
+#root { position:relative; width:1080px; height:1920px; font-family:"KR", sans-serif; color:var(--white); overflow:hidden; background:var(--ink); }
+.scene { position:absolute; inset:0; background:var(--ink); overflow:hidden; }
+.inner { position:absolute; inset:0; }
+.c { position:absolute; left:0; right:0; text-align:center; }
+.gold { color:var(--gold); }
+.b9 { font-weight:900; }
+.b7 { font-weight:700; }
+.glow { position:absolute; inset:0; background:radial-gradient(ellipse 70% 45% at 50% 48%, rgba(255,210,31,.10), rgba(0,0,0,0) 70%); }
+.bar { position:absolute; left:140px; right:140px; height:6px; background:var(--gold); }
+.chip { position:absolute; left:50%; transform:translateX(-50%); padding:14px 34px; border:3px solid var(--gold); border-radius:60px; font-weight:900; font-size:40px; letter-spacing:4px; color:var(--gold); white-space:nowrap; }
+.num { font-weight:900; font-size:330px; line-height:1; color:var(--gold); letter-spacing:-6px; }
+.item { font-weight:900; font-size:96px; line-height:1.2; letter-spacing:-2px; }
+.slide { position:absolute; inset:0; opacity:0; }
+.dots { position:absolute; left:0; right:0; top:1420px; display:flex; justify-content:center; gap:22px; }
+.dot { width:26px; height:26px; border-radius:50%; background:#2a2a2a; }
+.row { position:absolute; left:110px; right:110px; height:190px; border-radius:26px; background:#141414; border:2px solid #2b2b2b; display:flex; align-items:center; padding:0 44px; gap:28px; }
+.row .n { font-weight:900; font-size:72px; color:var(--gold); width:110px; }
+.row .t { display:flex; flex-direction:column; gap:8px; }
+.row .from { font-weight:700; font-size:40px; color:#9a9a9a; }
+.row .to { font-weight:900; font-size:62px; }
+#flash { position:absolute; inset:0; background:#fff; opacity:0; pointer-events:none; z-index:50; }
+#endcv { position:absolute; inset:0; }
+.btn { position:absolute; left:50%; top:1330px; margin-left:-300px; width:600px; text-align:center; padding:30px 0; background:var(--gold); color:var(--ink); border-radius:100px; font-weight:900; font-size:58px; white-space:nowrap; box-shadow:0 10px 50px rgba(255,210,31,.35); }
+</style>
+</head>
+<body>
+<div id="root" data-composition-id="main" data-start="0" data-duration="34" data-width="1080" data-height="1920">
+
+  <div id="s1" class="scene clip" data-start="0" data-duration="3" data-track-index="0">
+    <div class="inner" id="s1i">
+      <div class="glow"></div>
+      <div class="chip" style="top:470px" id="s1chip">소상공인 공감</div>
+      <div class="c b7" style="top:660px;font-size:76px" id="s1a">한국에서</div>
+      <div class="c b9" style="top:770px;font-size:118px;letter-spacing:-3px" id="s1b">절대 <span class="gold">망할 수 없는</span></div>
+      <div class="c b9" style="top:930px;font-size:118px;letter-spacing:-3px" id="s1c">사업 아이템 10가지</div>
+      <div class="bar" style="top:1130px" id="s1bar"></div>
+    </div>
+  </div>
+
+  <div id="s2" class="scene clip" data-start="3" data-duration="10" data-track-index="0">
+    <div class="inner" id="s2i">
+      <div class="glow"></div>
+      <div id="cam" class="inner">
+        <div class="slide" id="sl0"><div class="c num" style="top:520px">1</div><div class="c item" style="top:930px">남자의<br/>성욕</div></div>
+        <div class="slide" id="sl1"><div class="c num" style="top:520px">2</div><div class="c item" style="top:930px">여자의 예뻐지고자<br/>하는 욕구</div></div>
+        <div class="slide" id="sl2"><div class="c num" style="top:520px">3</div><div class="c item" style="top:930px">부모의<br/>자식 교육열</div></div>
+        <div class="slide" id="sl3"><div class="c num" style="top:520px">4</div><div class="c item" style="top:930px">늙지 않으려는<br/>욕망</div></div>
+        <div class="slide" id="sl4"><div class="c num" style="top:520px">5</div><div class="c item" style="top:930px">맛있는 것을<br/>먹고 싶은 식욕</div></div>
+        <div class="slide" id="sl5"><div class="c num" style="top:520px">6</div><div class="c item" style="top:930px">귀찮음을 해결해주는<br/>편리함</div></div>
+        <div class="slide" id="sl6"><div class="c num" style="top:520px">7</div><div class="c item" style="top:930px">아프면 찾게 되는<br/>건강</div></div>
+        <div class="slide" id="sl7"><div class="c num" style="top:520px">8</div><div class="c item" style="top:930px">죽으면 필요한<br/>장례</div></div>
+        <div class="slide" id="sl8"><div class="c num" style="top:520px">9</div><div class="c item" style="top:930px">스트레스<br/>풀어주는 술</div></div>
+        <div class="slide" id="sl9"><div class="c num" style="top:520px">10</div><div class="c item" style="top:930px">허영심을<br/>채워주는 명품</div></div>
+      </div>
+      <div class="dots">
+        <div class="dot" id="d0"></div><div class="dot" id="d1"></div><div class="dot" id="d2"></div><div class="dot" id="d3"></div><div class="dot" id="d4"></div>
+        <div class="dot" id="d5"></div><div class="dot" id="d6"></div><div class="dot" id="d7"></div><div class="dot" id="d8"></div><div class="dot" id="d9"></div>
+      </div>
+    </div>
+  </div>
+
+  <div id="s3" class="scene clip" data-start="13" data-duration="2.5" data-track-index="0">
+    <div class="inner" id="s3i">
+      <div class="c num" style="top:560px" id="q11">11</div>
+      <div class="c item" style="top:940px" id="qtxt">뭐가 있을까요<span class="gold" id="qmark">?</span></div>
+    </div>
+  </div>
+
+  <div id="s4" class="scene clip" data-start="15.5" data-duration="4.5" data-track-index="0">
+    <div class="inner" id="s4i">
+      <div class="glow"></div>
+      <div id="cam4" class="inner">
+        <div class="chip" style="top:480px">11번 정답</div>
+        <div class="c b9" style="top:640px;font-size:138px;letter-spacing:-4px;line-height:1.15" id="ans1">내 차를</div>
+        <div class="c b9 gold" style="top:800px;font-size:138px;letter-spacing:-4px;line-height:1.15" id="ans2">아끼는 마음</div>
+        <div class="bar" style="top:1010px" id="ansbar"></div>
+        <div class="c b7" style="top:1080px;font-size:62px;line-height:1.4" id="ans3">차는 나의<br/><span class="b9">두 번째 얼굴</span>이니까요</div>
+      </div>
+    </div>
+  </div>
+
+  <div id="s5" class="scene clip" data-start="20" data-duration="5" data-track-index="0">
+    <div class="inner" id="s5i">
+      <div class="c b7" style="top:400px;font-size:52px;color:#bdbdbd" id="m0a">근데 생각해보면</div>
+      <div class="c b9" style="top:480px;font-size:84px" id="m0b">이미 <span class="gold">다 들어있어요</span></div>
+      <div class="row" style="top:700px" id="r1"><div class="n">04</div><div class="t"><div class="from">늙지 않으려는 욕망</div><div class="to">→ 유리막코팅</div></div></div>
+      <div class="row" style="top:920px" id="r2"><div class="n">06</div><div class="t"><div class="from">귀찮음을 해결하는 편리함</div><div class="to">→ 맡기는 디테일링 세차</div></div></div>
+      <div class="row" style="top:1140px" id="r3"><div class="n">10</div><div class="t"><div class="from">허영심을 채워주는 명품</div><div class="to">→ 거울 같은 광택</div></div></div>
+    </div>
+  </div>
+
+  <div id="s6" class="scene clip" data-start="25" data-duration="4.5" data-track-index="0">
+    <div class="inner" id="s6i">
+      <div class="c b9 gold" style="top:470px;font-size:150px;line-height:1" id="qq">“</div>
+      <div class="c b9" style="top:640px;font-size:78px;line-height:1.35" id="q1">망하지 않는<br/>아이템은 없습니다</div>
+      <div class="c b9" style="top:900px;font-size:78px;line-height:1.35" id="q2">매일 문을 여는<br/><span class="gold">사장님</span>이 있을 뿐</div>
+      <div class="bar" style="top:1200px;left:420px;right:420px" id="qbar"></div>
+      <div class="c b7" style="top:1250px;font-size:50px;color:#cfcfcf" id="q3">오늘도 수고 많으셨습니다</div>
+    </div>
+  </div>
+
+  <div id="s7" class="scene clip" data-start="29.5" data-duration="4.5" data-track-index="0">
+    <div class="inner" id="s7i">
+      <canvas id="endcv" width="1080" height="1920"></canvas>
+      <div class="c b7" style="top:560px;font-size:46px;letter-spacing:10px;color:#cfcfcf" id="e0">CAR BASE</div>
+      <div class="c b9" style="top:640px;font-size:112px;letter-spacing:2px" id="e1">BRILA KOREA</div>
+      <div class="c b9 gold" style="top:780px;font-size:96px" id="e2">팀명지점</div>
+      <div class="bar" style="top:930px;left:340px;right:340px" id="ebar"></div>
+      <div class="c b7" style="top:990px;font-size:46px;line-height:1.5;color:#e6e6e6" id="e3">정밀광택 · 유리막코팅 · 디테일링 세차<br/>실내 · 에바 크리닝</div>
+      <div class="c b7" style="top:1170px;font-size:44px;color:#bdbdbd" id="e4">부산 강서구 명지동</div>
+      <div class="btn" id="ebtn">DM “견적” 보내기</div>
+    </div>
+  </div>
+
+  <div id="flash"></div>
+</div>
+
+<script>
+const tl = gsap.timeline({ paused:true });
+
+tl.from("#s1chip",{y:-40,opacity:0,duration:.35,ease:"back.out(2)"},0.05)
+  .from("#s1a",{y:40,opacity:0,duration:.3,ease:"power3.out"},0.3)
+  .from("#s1b",{scale:1.25,opacity:0,duration:.35,ease:"power4.out"},0.6)
+  .from("#s1c",{scale:1.25,opacity:0,duration:.35,ease:"power4.out"},1.0)
+  .from("#s1bar",{scaleX:0,duration:.5,ease:"power3.inOut"},1.4)
+  .fromTo("#s1i",{scale:1},{scale:1.06,duration:3,ease:"none"},0);
+
+for (let i=0;i<10;i++){
+  const t=3+i;
+  tl.set("#sl"+i,{opacity:1},t);
+  if (i<9) tl.set("#sl"+i,{opacity:0},t+1);
+  tl.fromTo("#cam",{scale:1.08},{scale:1,duration:.5,ease:"power3.out",immediateRender:false},t)
+    .fromTo("#sl"+i+" .num",{y:-60,opacity:0},{y:0,opacity:1,duration:.25,ease:"power3.out",immediateRender:false},t)
+    .fromTo("#sl"+i+" .item",{y:50,opacity:0},{y:0,opacity:1,duration:.3,ease:"power3.out",immediateRender:false},t+0.08)
+    .set("#d"+i,{backgroundColor:"#ffd21f"},t);
+}
+
+tl.from("#q11",{scale:.6,opacity:0,duration:.4,ease:"back.out(2)"},13.05)
+  .from("#qtxt",{opacity:0,y:40,duration:.35},13.4)
+  .fromTo("#qmark",{opacity:1},{opacity:.15,duration:.25,repeat:5,yoyo:true,ease:"none",immediateRender:false},14.0)
+  .fromTo("#s3i",{scale:1},{scale:1.05,duration:2.5,ease:"none"},13);
+
+tl.fromTo("#flash",{opacity:0},{opacity:1,duration:.06,immediateRender:false},15.44)
+  .to("#flash",{opacity:0,duration:.45,ease:"power2.out"},15.5)
+  .fromTo("#cam4",{scale:1.14},{scale:1,duration:.7,ease:"power3.out"},15.5)
+  .from("#ans1",{y:60,opacity:0,duration:.3,ease:"power4.out"},15.55)
+  .from("#ans2",{y:60,opacity:0,duration:.3,ease:"power4.out"},15.8)
+  .from("#ansbar",{scaleX:0,duration:.45,ease:"power3.inOut"},16.3)
+  .from("#ans3",{y:40,opacity:0,duration:.45,ease:"power3.out"},17.5);
+
+tl.from("#m0a",{opacity:0,y:30,duration:.3},20.05)
+  .from("#m0b",{opacity:0,scale:1.15,duration:.35,ease:"power4.out"},20.4)
+  .from("#r1",{x:-120,opacity:0,duration:.35,ease:"power3.out"},21.0)
+  .from("#r2",{x:120,opacity:0,duration:.35,ease:"power3.out"},22.0)
+  .from("#r3",{x:-120,opacity:0,duration:.35,ease:"power3.out"},23.0)
+  .to(["#r1 .to","#r2 .to","#r3 .to"],{color:"#ffd21f",duration:.2,stagger:.15},24.0);
+
+tl.from("#qq",{opacity:0,y:-30,duration:.35},25.05)
+  .from("#q1",{opacity:0,y:40,duration:.45,ease:"power3.out"},25.2)
+  .from("#q2",{opacity:0,y:40,duration:.45,ease:"power3.out"},26.5)
+  .from("#qbar",{scaleX:0,duration:.4},27.8)
+  .from("#q3",{opacity:0,duration:.5},28.0)
+  .fromTo("#s6i",{scale:1},{scale:1.04,duration:4.5,ease:"none"},25);
+
+tl.fromTo("#flash",{opacity:0},{opacity:.85,duration:.05,immediateRender:false},29.47)
+  .to("#flash",{opacity:0,duration:.4},29.52)
+  .from("#e0",{opacity:0,y:-20,duration:.3},29.6)
+  .from("#e1",{opacity:0,scale:1.2,duration:.35,ease:"power4.out"},29.7)
+  .from("#e2",{opacity:0,y:30,duration:.3},30.0)
+  .from("#ebar",{scaleX:0,duration:.4},30.2)
+  .from("#e3",{opacity:0,duration:.4},30.5)
+  .from("#e4",{opacity:0,duration:.4},30.8)
+  .from("#ebtn",{opacity:0,y:40,duration:.4,ease:"back.out(2)"},31.2)
+  .to("#ebtn",{scale:1.06,duration:.25,yoyo:true,repeat:5,ease:"sine.inOut"},31.75);
+
+const cv=document.getElementById("endcv"), cx=cv.getContext("2d");
+function drawHex(p){
+  cx.fillStyle="#060606"; cx.fillRect(0,0,1080,1920);
+  const R=70, w=Math.sqrt(3)*R, h=1.5*R;
+  const sweep=-400+p*2800;
+  cx.lineWidth=2;
+  for(let r=-1;r<1920/h+2;r++){
+    for(let c=-1;c<1080/w+2;c++){
+      const x=c*w+(r%2?w/2:0), y=r*h;
+      const d=Math.abs(y-sweep), a=Math.max(0.06,0.6*Math.exp(-(d*d)/(2*220*220)));
+      cx.strokeStyle="rgba(255,210,31,"+a.toFixed(3)+")";
+      cx.beginPath();
+      for(let k=0;k<6;k++){ const an=Math.PI/3*k+Math.PI/6; const px=x+R*.92*Math.cos(an), py=y+R*.92*Math.sin(an); if(k) cx.lineTo(px,py); else cx.moveTo(px,py); }
+      cx.closePath(); cx.stroke();
+    }
+  }
+  const g=cx.createRadialGradient(540,900,50,540,900,900);
+  g.addColorStop(0,"rgba(6,6,6,.82)"); g.addColorStop(1,"rgba(6,6,6,.2)");
+  cx.fillStyle=g; cx.fillRect(0,0,1080,1920);
+}
+const hp={p:0};
+drawHex(0);
+tl.fromTo(hp,{p:0},{p:1,duration:4.5,ease:"none",immediateRender:false,onUpdate:()=>drawHex(hp.p)},29.5);
+tl.to({}, {duration:0.01}, 33.99);
+
+window.__timelines = window.__timelines || {};
+window.__timelines["main"] = tl;
+tl.seek(0);
+</script>
+</body>
+</html>
