@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<title>BRILA 사이드미러 코팅 추가이미지</title>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700;900&display=swap" rel="stylesheet">
+<style>
+/* 스마트스토어 대표·추가 이미지 원본 (각 1000x1000). build.js가 .card 단위로 캡처합니다. */
+:root{--gold:#c9a24f;--gold2:#e3c57a;--ink:#0b0b0c;--mute:#9a9ca1}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:#444;font-family:"Noto Sans KR",sans-serif;word-break:keep-all}
+.card{width:1000px;height:1000px;position:relative;overflow:hidden;background:var(--ink);color:#fff;margin-bottom:20px}
+.bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.logo{font-weight:900;letter-spacing:.08em;color:var(--gold2);font-size:30px}
+.logo small{display:block;font-size:15px;letter-spacing:.2em;font-weight:500;color:var(--mute)}
+h1{font-size:76px;line-height:1.12;font-weight:900;letter-spacing:-.03em}
+h2{font-size:58px;line-height:1.15;font-weight:900;letter-spacing:-.03em}
+.gold{color:var(--gold2)}
+.sub{font-size:30px;line-height:1.5;color:#d9dade;font-weight:500}
+.pt{margin-top:22px}
+.pt b{display:inline-block;background:var(--gold);color:var(--ink);font-size:32px;font-weight:900;padding:6px 18px;border-radius:4px}
+.pt p{font-size:27px;margin-top:10px;color:#eceded;font-weight:500}
+.lab{position:absolute;bottom:0;padding:10px 26px;font-size:36px;font-weight:900}
+.lab.b{background:#111;color:#fff}.lab.a{background:var(--gold);color:var(--ink)}
+.cap{position:absolute;left:0;right:0;bottom:0;padding:200px 64px 64px;background:linear-gradient(180deg,transparent,rgba(0,0,0,.82) 55%)}
+.white{background:#fff;color:var(--ink)}
+table{border-collapse:collapse;width:100%}
+td{font-size:25px;padding:13px 0;border-bottom:2px solid #e3e3e5;vertical-align:top}
+td:first-child{width:200px;color:#777;font-weight:700}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.cell{border:2px solid #e3e3e5;border-radius:10px;padding:16px 18px}
+.cell span{display:block;font-size:21px;color:#777;font-weight:700}
+.cell b{font-size:31px;font-weight:900}
+.stat{display:flex;justify-content:space-between;align-items:baseline;border:2px solid #6b5a33;padding:20px 30px;margin-top:-2px}
+.stat span{font-size:27px;color:#e9e3d2;font-weight:700}
+.stat b{font-size:58px;font-weight:900;color:var(--gold2);letter-spacing:-.02em}
+.stat b small{font-size:28px;margin-left:6px}
+</style>
+</head>
+<body>
+
+<!-- 대표 이미지: 흰 배경 제품 단독 -->
+<div class="card" id="main"><img class="bg" src="src/sq01.jpg" alt=""></div>
+
+<!-- 1 핵심 소구 -->
+<div class="card" id="add-01">
+  <img class="bg" src="src/sq02.jpg" alt="">
+  <div style="position:absolute;inset:0;background:linear-gradient(180deg,#0b0b0c 0 37%,transparent 44%)"></div>
+  <div style="position:absolute;inset:0;background:linear-gradient(90deg,#0b0b0c 0 63%,transparent 71%)"></div>
+  <div style="position:absolute;left:64px;top:60px;right:64px">
+    <p class="sub gold" style="font-weight:700">해외 프로도 인정한 일본 카케어 브랜드</p>
+    <h1 style="margin-top:14px">물방울이 맺히지 않는<br><span class="gold">압도적 슈퍼 발수</span></h1>
+  </div>
+  <div style="position:absolute;left:64px;top:370px;width:560px">
+    <div class="pt"><b>① 슈퍼 발수</b><p>표면에 물방울이 맺히지 않는 신기술</p></div>
+    <div class="pt"><b>② 5분 간편 시공</b><p>뿌린 뒤 자연 건조만 하면 끝</p></div>
+    <div class="pt"><b>③ 1병으로 약 20회</b><p>효과 약 1개월, 한 병으로 약 20개월분</p></div>
+  </div>
+</div>
+
+<!-- 2 사이드미러 전후 -->
+<div class="card" id="add-02">
+  <div style="padding:56px 56px 0"><h2>사이드미러 <span class="gold">시공 전·후</span></h2><p class="sub" style="margin-top:8px">빗물이 맺히지 않아 차선 변경 시야가 선명합니다</p></div>
+  <div style="position:absolute;left:40px;right:40px;bottom:40px;top:270px;display:grid;grid-template-columns:1fr 1fr;gap:12px">
+    <div style="position:relative;overflow:hidden"><img class="bg" src="src/mir_before.jpg" alt=""><span class="lab b" style="left:0">시공 전</span></div>
+    <div style="position:relative;overflow:hidden"><img class="bg" src="src/mir_after.jpg" alt=""><span class="lab a" style="left:0">시공 후</span></div>
+  </div>
+</div>
+
+<!-- 3 후방카메라 전후 -->
+<div class="card" id="add-03">
+  <div style="padding:56px 56px 0"><h2>후방카메라 <span class="gold">시공 전·후</span></h2><p class="sub" style="margin-top:8px">비 오는 날에도 주차 화면이 또렷하게</p></div>
+  <div style="position:absolute;left:40px;right:40px;bottom:40px;top:270px;display:grid;grid-template-rows:1fr 1fr;gap:12px">
+    <div style="position:relative;overflow:hidden"><img class="bg" src="src/cam_before.jpg" alt=""><span class="lab b" style="right:0">시공 전</span></div>
+    <div style="position:relative;overflow:hidden"><img class="bg" src="src/cam_after.jpg" alt=""><span class="lab a" style="right:0">시공 후</span></div>
+  </div>
+</div>
+
+<!-- 4 시공 3단계 -->
+<div class="card white" id="add-04">
+  <div style="background:var(--ink);color:#fff;padding:48px 56px"><h2>간단 3단계 <span class="gold">시공 방법</span></h2></div>
+  <div style="padding:30px 56px;display:grid;gap:22px" id="steps"></div>
+</div>
+
+<!-- 5 제품 상세 -->
+<div class="card white" id="add-05">
+  <div style="padding:56px 56px 0;display:grid;grid-template-columns:1fr 300px;gap:30px">
+    <div>
+      <h2 style="border-left:10px solid var(--gold);padding-left:20px;font-size:50px">제품 상세</h2>
+      <table style="margin-top:26px" id="spec"></table>
+    </div>
+    <div style="position:relative;overflow:hidden"><img src="src/sq01.jpg" alt="" style="position:absolute;width:560px;left:-130px;top:-10px"></div>
+  </div>
+  <div class="grid" style="padding:28px 56px 0" id="rate"></div>
+</div>
+
+<!-- 6 물방울 매크로 -->
+<div class="card" id="add-06"><img class="bg" src="src/sq08.jpg" alt="">
+  <div class="cap"><h2>물방울이 <span class="gold">구슬처럼</span><br>맺혀 굴러 떨어집니다</h2></div></div>
+
+<!-- 7 사이드미러 -->
+<div class="card" id="add-07"><img class="bg" src="src/sq07.jpg" alt="">
+  <div class="cap"><h2>비 오는 날에도<br><span class="gold">선명한 사이드미러</span></h2></div></div>
+
+<!-- 8 후방카메라 -->
+<div class="card" id="add-08"><img class="bg" src="src/sq09.jpg" alt="">
+  <div class="cap"><h2>후방카메라 렌즈에도<br><span class="gold">한 번 뿌리면 끝</span></h2></div></div>
+
+<!-- 9 브랜드 신뢰 -->
+<div class="card" id="add-09" style="background:radial-gradient(circle at 70% 0,#2a2418,#0b0b0c 60%)">
+  <div style="padding:60px 64px 0;text-align:center">
+    <div class="logo" style="font-size:64px">BRILA<small>PREMIUM GLASS COATING</small></div>
+    <p class="sub" style="margin-top:26px">자동차·이륜차·선박·철도·태양광 패널까지<br>약 30년 코팅 전문 일본 제조사가 개발한 브랜드</p>
+  </div>
+  <div style="padding:34px 64px 0" id="stats"></div>
+  <p style="position:absolute;left:64px;right:64px;bottom:40px;text-align:center;font-size:22px;color:var(--mute)">전 세계 40여 개국 전개 · 수치는 제조사 발표 자료 기준(2022·2024년)</p>
+</div>
+
+<script>
+{
+const steps=[['STEP 1','세척','표면의 오염을 깨끗이 닦아냅니다','src/step1.jpg'],['STEP 2','분사','미러·렌즈 표면에 골고루 뿌립니다','src/step2.jpg'],['STEP 3','건조','그대로 자연 건조. 닦아낼 필요 없어요','src/step3.jpg']];
+document.getElementById('steps').innerHTML=steps.map(s=>`<div style="display:grid;grid-template-columns:1fr 470px;gap:24px;align-items:center;border-bottom:2px solid #e3e3e5;padding-bottom:22px"><div><b style="background:var(--ink);color:#fff;font-size:24px;padding:4px 14px">${s[0]}</b><p style="font-size:48px;font-weight:900;margin-top:10px">${s[1]}</p><p style="font-size:25px;color:#555;font-weight:500">${s[2]}</p></div><img src="${s[3]}" style="width:470px;height:180px;object-fit:cover" alt=""></div>`).join('');
+const spec=[['제품명','사이드미러 코팅'],['품번','PSJ983'],['용량','200ml (약 20회)'],['사용기한','미개봉 제조일로부터 3년<br>개봉 후 2년'],['타입','스프레이 · 1층 1액'],['시공 대상','신차 · 기존 차량'],['주요 성분','이소프로필알코올, 실리카 화합물']];
+document.getElementById('spec').innerHTML=spec.map(r=>`<tr><td>${r[0]}</td><td>${r[1]}</td></tr>`).join('');
+const rate=[['슈퍼 발수','◎ 매우 우수'],['시공 시간','◎ 1대 5분'],['효과 지속','약 1개월'],['시공성','○ 쉬움'],['출고 직후','◎ 시공 가능'],['첫 세차','시공 7일 후부터']];
+document.getElementById('rate').innerHTML=rate.map(r=>`<div class="cell"><span>${r[0]}</span><b>${r[1]}</b></div>`).join('');
+const stats=[['자동차 코팅 누적 출하','1,388,885','대'],['스마트폰·태블릿 코팅 누적 출하','1,965,232','대'],['딜러 채택 매장','2,872','곳'],['디테일링샵 채택 매장','1,212','곳']];
+document.getElementById('stats').innerHTML=stats.map(s=>`<div class="stat"><span>${s[0]}</span><b>${s[1]}<small>${s[2]}</small></b></div>`).join('');
+}
+</script>
+</body>
+</html>
