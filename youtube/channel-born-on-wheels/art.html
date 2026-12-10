@@ -1,0 +1,58 @@
+<!doctype html><html><head><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,900;1,9..144,600&family=Inter:wght@700&display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#222}
+:root{--navy:#1d2150;--navy2:#2b2f6e;--gold:#f2c35b;--cream:#f6e7c8;--red:#d9463b}
+.star{position:absolute;color:#fff;font-family:serif}
+/* ===== BANNER 2048x1152 ===== */
+#banner{position:relative;width:2048px;height:1152px;overflow:hidden;
+ background:radial-gradient(ellipse at 50% 55%,#353a85 0%,var(--navy) 55%,#12153a 100%)}
+#banner .road{position:absolute;left:0;right:0;bottom:0;height:300px;background:linear-gradient(#141737,#0c0e26)}
+#banner .road:before{content:"";position:absolute;left:0;right:0;top:140px;height:14px;
+ background:repeating-linear-gradient(90deg,var(--gold) 0 90px,transparent 90px 170px);opacity:.8}
+#banner .hills{position:absolute;left:-50px;right:-50px;bottom:290px;height:150px;
+ background:radial-gradient(ellipse at 20% 100%,#252a63 40%,transparent 41%),radial-gradient(ellipse at 70% 100%,#22265b 45%,transparent 46%)}
+.safe{position:absolute;justify-content:center;left:406px;top:407px;width:1235px;height:338px;display:flex;align-items:center}
+.emblem{width:270px;height:270px;border-radius:50%;flex:none;position:relative;
+ background:radial-gradient(circle,#fbf1dc 0%,var(--cream) 62%,#e9cf9b 100%);
+ border:10px solid var(--gold);box-shadow:0 0 0 6px var(--navy),0 0 0 12px rgba(242,195,91,.5),0 12px 40px rgba(0,0,0,.5);overflow:hidden}
+.emblem img{position:absolute;left:50%;top:54%;width:118%;transform:translate(-50%,-50%);
+ -webkit-mask-image:radial-gradient(ellipse 60% 58% at 50% 50%,#000 70%,transparent 100%)}
+.titles{margin-left:44px;color:#fff}
+.t1{font-family:Fraunces;font-weight:900;font-size:116px;line-height:1;letter-spacing:-2px;white-space:nowrap;color:var(--cream);
+ text-shadow:0 6px 0 #0d1030,0 0 30px rgba(242,195,91,.25)}
+.t1 span{color:var(--gold)}
+.t2{margin-top:16px;font-family:Fraunces;font-style:italic;font-weight:600;font-size:46px;color:#e8e3ff}
+.qbadge{position:absolute;top:90px;width:76px;height:76px;border-radius:50%;background:var(--gold);color:var(--navy);
+ font-family:Fraunces;font-weight:900;font-size:52px;display:flex;align-items:center;justify-content:center;box-shadow:0 6px 0 #a57b25}
+.odo{position:absolute;right:470px;bottom:330px;display:none}
+/* ===== PROFILE 800x800 ===== */
+#profile{position:relative;width:800px;height:800px;overflow:hidden;background:var(--navy)}
+#profile .ring{position:absolute;inset:40px;overflow:hidden;border-radius:50%;background:radial-gradient(circle,#fbf1dc 0%,var(--cream) 60%,#e7cb93 100%);
+ border:26px solid var(--gold);box-shadow:0 0 0 14px #2b2f6e inset}
+#profile img{position:absolute;left:50%;top:46%;width:104%;transform:translate(-50%,-50%);
+ -webkit-mask-image:radial-gradient(ellipse 62% 60% at 50% 50%,#000 72%,transparent 100%)}
+#profile .tag{position:absolute;left:50%;bottom:92px;transform:translateX(-50%);background:var(--red);color:#fff;
+ font-family:Inter;font-weight:700;font-size:58px;padding:6px 34px;border-radius:14px;border:6px solid var(--navy);letter-spacing:2px}
+</style></head><body>
+<div id="banner">
+ <div class="hills"></div><div class="road"></div>
+ <div class="star" style="left:180px;top:120px;font-size:60px">✦</div>
+ <div class="star" style="left:520px;top:260px;font-size:28px">✦</div>
+ <div class="star" style="left:820px;top:150px;font-size:40px;color:var(--gold)">✦</div>
+ <div class="star" style="left:1350px;top:210px;font-size:34px">✦</div>
+ <div class="star" style="left:1700px;top:120px;font-size:62px;color:var(--gold)">✦</div>
+ <div class="star" style="left:1880px;top:330px;font-size:26px">✦</div>
+ <div class="star" style="left:300px;top:380px;font-size:22px">✦</div>
+ <div class="star" style="left:1180px;top:330px;font-size:20px">✦</div>
+ <div class="qbadge" style="left:1700px;top:520px">?</div>
+ <div class="qbadge" style="left:1800px;top:470px;transform:scale(.8)">?</div>
+ <div class="qbadge" style="left:1880px;top:560px;transform:scale(.65)">?</div>
+ <div class="safe">
+  <div class="emblem"><img src="car_front.png"></div>
+  <div class="titles"><div class="t1">Born on <span>Wheels</span></div>
+  <div class="t2">What if you were born as a car?</div></div>
+ </div>
+</div>
+<div id="profile"><div class="ring"><img src="car_front.png"></div><div class="tag">AGE 0</div></div>
+</body></html>
