@@ -3,6 +3,8 @@ import json,sys,os,subprocess,html
 E,SJ,W=sys.argv[1],sys.argv[2],sys.argv[3]; os.makedirs(W,exist_ok=True)
 HERE=os.path.dirname(os.path.abspath(__file__))
 L={l['i']:l for l in json.load(open(E+'/lines.json'))}; SH=json.load(open(SJ))
+M=json.load(open(E+'/meta.json')) if os.path.exists(E+'/meta.json') else {}
+FULL=M.get('title_plain','What If Zeus Was Your Dad?')
 def dur(f): return float(subprocess.check_output(['ffprobe','-v','error','-show_entries','format=duration','-of','csv=p=0',f]))
 css='''<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,900;1,9..144,600&family=Inter:wght@800;900&display=swap" rel="stylesheet">
 <style>body{margin:0;background:transparent}.f{position:relative;width:1080px;height:1920px;overflow:hidden}
@@ -19,7 +21,7 @@ for s in SH:
   h=['<!doctype html><html><head><meta charset="utf-8">'+css+'</head><body>']
   for k,i in enumerate(s['lines']):
     l=L[i]; age=f'<div class="age">{l["card"]}</div>' if l['card'].startswith('AGE') else ''
-    wm='Full life: What If Zeus Was Your Dad?' if k==len(s['lines'])-1 else 'Ten Minute Lives'
+    wm='Full life: '+FULL if k==len(s['lines'])-1 else 'Ten Minute Lives'
     h.append(f'<div class="f" id="v{i:02d}"><div class="g"></div><div class="hook">{s["hook"]}</div>{age}<div class="cap"><span>{html.escape(l["text"])}</span></div><div class="wm">{wm}</div></div>')
   open(f'{d}/ov.html','w').write(''.join(h)+'</body></html>')
   subprocess.run(['node',f'{HERE}/zshot_v.js',f'{d}/ov.html',d],check=True)
