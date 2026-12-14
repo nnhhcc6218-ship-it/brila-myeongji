@@ -1,7 +1,7 @@
 import subprocess,json,os
 import sys
 E=sys.argv[1]; OUT=sys.argv[2]; S='/tmp/claude-0/s/326163328685/scratchpad'
-seg=f'{S}/zseg_ep'; os.makedirs(seg,exist_ok=True)
+seg=f'{S}/zseg_'+os.path.basename(E); os.makedirs(seg,exist_ok=True)
 def dur(f): return float(subprocess.check_output(['ffprobe','-v','error','-show_entries','format=duration','-of','csv=p=0',f]))
 L=json.load(open(E+'/lines.json')); M=json.load(open(E+'/meta.json')) if os.path.exists(E+'/meta.json') else {'flash':True}; lst=[]
 bgmap={'title':'02','rating':'05'}
