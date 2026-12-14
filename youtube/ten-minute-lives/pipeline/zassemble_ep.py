@@ -3,7 +3,7 @@ import sys
 E=sys.argv[1]; OUT=sys.argv[2]; S='/tmp/claude-0/s/326163328685/scratchpad'
 seg=f'{S}/zseg_ep'; os.makedirs(seg,exist_ok=True)
 def dur(f): return float(subprocess.check_output(['ffprobe','-v','error','-show_entries','format=duration','-of','csv=p=0',f]))
-L=json.load(open(E+'/lines.json')); lst=[]
+L=json.load(open(E+'/lines.json')); M=json.load(open(E+'/meta.json')) if os.path.exists(E+'/meta.json') else {'flash':True}; lst=[]
 bgmap={'title':'02','rating':'05'}
 for n,l in enumerate(L):
   i=l['i']; a=f"{E}/voice/{i:02d}.wav"; D=round(dur(a)+0.75+(1.2 if i==len(L) else 0)+(0.9 if l['card'] else 0),2); fr=int(D*30)
@@ -15,10 +15,10 @@ for n,l in enumerate(L):
   else: z="1.14"; x=f"(iw-iw/zoom)*(1-on/{fr})"
   base=f"[0:v]scale=3840:2160,zoompan=z='{z}':x='{x}':y='ih/2-(ih/zoom/2)':d={fr}:s=1920x1080:fps=30"
   if l['card'] in ('title','end') or l['card'].startswith('rating'): base+=",gblur=sigma=14"
-  if i==2: base+=",crop=1880:1060:'20+14*sin(t*45)*lt(t,0.7)':'10+10*cos(t*38)*lt(t,0.7)',scale=1920:1080"
+  if i==2 and M.get('flash',True): base+=",crop=1880:1060:'20+14*sin(t*45)*lt(t,0.7)':'10+10*cos(t*38)*lt(t,0.7)',scale=1920:1080"
   base+=",format=rgba[bg];"
   fx=""
-  if i==1:
+  if i==1 and M.get('flash',True):
     fx="color=white:s=1920x1080:d=%s,format=rgba,colorchannelmixer=aa=0.75[w];[bg][w]overlay=enable='between(t,3.55,3.68)+between(t,3.85,3.95)'[bg];"%D
   vf=base+fx+"[bg][1:v]overlay=0:0,format=yuv420p"
   if i==1: vf+=",fade=t=in:st=0:d=0.5"

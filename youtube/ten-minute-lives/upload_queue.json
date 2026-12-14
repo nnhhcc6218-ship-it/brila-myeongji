@@ -1,19 +1,99 @@
 {
- "_rules": "Windsor free plan = 1 YouTube upload/day (resets 00:00 PT = 17:00 KST). Upload the first item with status 'queued' to Windsor youtube account 199569 (verify channel_title == 'Ten Minute Lives') as PRIVATE, no publish_at. Then set status 'uploaded', video_id, uploaded_at, commit and push. Owner publishes manually after review.",
+ "_rules": "Windsor free plan = 1 YouTube upload/day (resets 00:00 PT = 17:00 KST). Upload the first item with status 'queued' to Windsor youtube account 199569 (verify channel_title == 'Ten Minute Lives') as PRIVATE, no publish_at. Then set status 'uploaded', video_id, uploaded_at, commit and push. Owner publishes manually after review. If an item has 'thumb', also try update_video_thumbnail (works only after channel phone verification; ignore failure).",
  "raw_base": "https://raw.githubusercontent.com/nnhhcc6218-ship-it/brila-myeongji/ccr-882929f1-hylpnq/youtube/ten-minute-lives/",
  "items": [
-  {"id":"ep01","status":"uploaded","video_id":"bsjbqYLm19o","uploaded_at":"2026-12-14","note":"scheduled public 2026-12-16 05:00 KST"},
-  {"id":"ep01-S1","status":"queued","file":"ep01-zeus/shorts/S1_snakes.mp4","title":"Your Stepmom Sent Snakes to Your Cradle #shorts",
-   "description":"When your dad is Zeus, your stepmom is Hera... and she does NOT like you.\nWatch your entire life as the child of Zeus on the channel: What If Zeus Was Your Dad?\n\n#shorts #GreekMythology #Zeus #Hera #Hermes",
-   "tags":["shorts","greek mythology","zeus","hera","hermes","what if","ten minute lives"]},
-  {"id":"ep01-S2","status":"queued","file":"ep01-zeus/shorts/S2_birthday.mp4","title":"Every Gift From the Greek Gods Is a Test #shorts",
-   "description":"Your 10th birthday on Olympus. Apollo, Ares, Athena, Hermes... and Dad forgot.\nWatch your entire life as the child of Zeus on the channel: What If Zeus Was Your Dad?\n\n#shorts #GreekMythology #Zeus #Apollo #Athena",
-   "tags":["shorts","greek mythology","zeus","apollo","athena","ares","what if","ten minute lives"]},
-  {"id":"ep01-S3","status":"queued","file":"ep01-zeus/shorts/S3_bull.mp4","title":"When Your Dad Is Zeus... #shorts",
-   "description":"Bedtime stories with real lightning. Parents' day... as a bull.\nWatch your entire life as the child of Zeus on the channel: What If Zeus Was Your Dad?\n\n#shorts #GreekMythology #Zeus #Titans",
-   "tags":["shorts","greek mythology","zeus","titans","what if","ten minute lives"]},
-  {"id":"ep01-S4","status":"queued","file":"ep01-zeus/shorts/S4_promise.mp4","title":"Making Zeus Keep ONE Promise #shorts",
-   "description":"Zeus has never kept a promise in his life. You need him to keep one.\nWatch your entire life as the child of Zeus on the channel: What If Zeus Was Your Dad?\n\n#shorts #GreekMythology #Zeus #Styx",
-   "tags":["shorts","greek mythology","zeus","river styx","what if","ten minute lives"]}
+  {
+   "id": "ep01",
+   "status": "uploaded",
+   "video_id": "bsjbqYLm19o",
+   "uploaded_at": "2026-12-14",
+   "note": "scheduled public 2026-12-16 05:00 KST"
+  },
+  {
+   "id": "ep01-S1",
+   "status": "queued",
+   "file": "ep01-zeus/shorts/S1_snakes.mp4",
+   "title": "Your Stepmom Sent Snakes to Your Cradle #shorts",
+   "description": "When your dad is Zeus, your stepmom is Hera... and she does NOT like you.\nWatch your entire life as the child of Zeus on the channel: What If Zeus Was Your Dad?\n\n#shorts #GreekMythology #Zeus #Hera #Hermes",
+   "tags": [
+    "shorts",
+    "greek mythology",
+    "zeus",
+    "hera",
+    "hermes",
+    "what if",
+    "ten minute lives"
+   ]
+  },
+  {
+   "id": "ep01-S2",
+   "status": "queued",
+   "file": "ep01-zeus/shorts/S2_birthday.mp4",
+   "title": "Every Gift From the Greek Gods Is a Test #shorts",
+   "description": "Your 10th birthday on Olympus. Apollo, Ares, Athena, Hermes... and Dad forgot.\nWatch your entire life as the child of Zeus on the channel: What If Zeus Was Your Dad?\n\n#shorts #GreekMythology #Zeus #Apollo #Athena",
+   "tags": [
+    "shorts",
+    "greek mythology",
+    "zeus",
+    "apollo",
+    "athena",
+    "ares",
+    "what if",
+    "ten minute lives"
+   ]
+  },
+  {
+   "id": "ep02",
+   "status": "queued",
+   "file": "ep02-hades/TenMinuteLives_EP02_Hades.mp4",
+   "thumb": "ep02-hades/thumb.png",
+   "title": "What If Hades Was Your Dad? (Your Entire Life)",
+   "description": "What if your dad was Hades, King of the Underworld?\nA three-headed babysitter, a skeleton school bus, ghost teachers... and the one rule the dead can never break.\nLive your entire life as the child of Hades, in under 10 minutes.\n\nWho should be your parent next? Medusa? Poseidon? Tell me in the comments 👇\n\n0:00 Born in the dark\n0:34 Age 0 — Persephone & Cerberus\n1:17 Age 3 — Mom leaves for spring\n2:05 Age 6 — School across the River Styx\n2:51 Age 8 — Helping Sisyphus\n3:19 Uncle Zeus visits\n3:45 Age 10 — Seeing the sun\n4:33 Age 13 — The Helm of Darkness\n5:11 Age 15 — The ghost girl\n5:47 Dad's anger\n6:54 Age 18 — Choosing your path\n7:36 Ending\n\n#GreekMythology #Hades #Persephone #WhatIf #TenMinuteLives",
+   "tags": [
+    "greek mythology",
+    "hades",
+    "persephone",
+    "cerberus",
+    "underworld",
+    "what if",
+    "greek gods",
+    "mythology explained",
+    "river styx",
+    "charon",
+    "ten minute lives",
+    "animated story",
+    "your life as"
+   ]
+  },
+  {
+   "id": "ep01-S3",
+   "status": "queued",
+   "file": "ep01-zeus/shorts/S3_bull.mp4",
+   "title": "When Your Dad Is Zeus... #shorts",
+   "description": "Bedtime stories with real lightning. Parents' day... as a bull.\nWatch your entire life as the child of Zeus on the channel: What If Zeus Was Your Dad?\n\n#shorts #GreekMythology #Zeus #Titans",
+   "tags": [
+    "shorts",
+    "greek mythology",
+    "zeus",
+    "titans",
+    "what if",
+    "ten minute lives"
+   ]
+  },
+  {
+   "id": "ep01-S4",
+   "status": "queued",
+   "file": "ep01-zeus/shorts/S4_promise.mp4",
+   "title": "Making Zeus Keep ONE Promise #shorts",
+   "description": "Zeus has never kept a promise in his life. You need him to keep one.\nWatch your entire life as the child of Zeus on the channel: What If Zeus Was Your Dad?\n\n#shorts #GreekMythology #Zeus #Styx",
+   "tags": [
+    "shorts",
+    "greek mythology",
+    "zeus",
+    "river styx",
+    "what if",
+    "ten minute lives"
+   ]
+  }
  ]
 }

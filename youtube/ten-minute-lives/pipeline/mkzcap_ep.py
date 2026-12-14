@@ -1,6 +1,8 @@
 import json,sys,html
 E,out=sys.argv[1],sys.argv[2]
 L=json.load(open(E+'/lines.json'))
+import os
+M=json.load(open(E+'/meta.json')) if os.path.exists(E+'/meta.json') else {'title_html':'What If <b>Zeus</b><br>Was Your Dad?'}
 h=['''<!doctype html><html><head><meta charset="utf-8">
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,900;1,9..144,600&family=Inter:wght@800&display=swap" rel="stylesheet">
 <style>body{margin:0;background:transparent}
@@ -19,7 +21,7 @@ h=['''<!doctype html><html><head><meta charset="utf-8">
 </style></head><body>''']
 for l in L:
   i=l['i']; c=l['card']; inner=''
-  if c=='title': inner='<div class="card"><div class="big">What If <b>Zeus</b><br>Was Your Dad?</div><div class="sub">Your entire life in 10 minutes.</div></div>'
+  if c=='title': inner='<div class="card"><div class="big">'+M['title_html']+'</div><div class="sub">Your entire life in 10 minutes.</div></div>'
   elif c.startswith('rating'):
     n=int(c.split(':')[1]); inner=f'<div class="card"><div class="rate">DAD RATING</div><div class="stars">{"★"*n}<s>{"★"*(5-n)}</s></div></div>'
   elif c=='end': inner='<div class="card"><div class="big" style="font-size:96px">Who should be<br>your parent <b>next?</b></div><div class="sub">Tell me in the comments &middot; Subscribe for another life</div></div>'
