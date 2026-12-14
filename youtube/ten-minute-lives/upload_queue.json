@@ -1,0 +1,19 @@
+{
+ "_rules": "Windsor free plan = 1 YouTube upload/day (resets 00:00 PT = 17:00 KST). Upload the first item with status 'queued' to Windsor youtube account 199569 (verify channel_title == 'Ten Minute Lives') as PRIVATE, no publish_at. Then set status 'uploaded', video_id, uploaded_at, commit and push. Owner publishes manually after review.",
+ "raw_base": "https://raw.githubusercontent.com/nnhhcc6218-ship-it/brila-myeongji/ccr-882929f1-hylpnq/youtube/ten-minute-lives/",
+ "items": [
+  {"id":"ep01","status":"uploaded","video_id":"bsjbqYLm19o","uploaded_at":"2026-12-14","note":"scheduled public 2026-12-16 05:00 KST"},
+  {"id":"ep01-S1","status":"queued","file":"ep01-zeus/shorts/S1_snakes.mp4","title":"Your Stepmom Sent Snakes to Your Cradle #shorts",
+   "description":"When your dad is Zeus, your stepmom is Hera... and she does NOT like you.\nWatch your entire life as the child of Zeus on the channel: What If Zeus Was Your Dad?\n\n#shorts #GreekMythology #Zeus #Hera #Hermes",
+   "tags":["shorts","greek mythology","zeus","hera","hermes","what if","ten minute lives"]},
+  {"id":"ep01-S2","status":"queued","file":"ep01-zeus/shorts/S2_birthday.mp4","title":"Every Gift From the Greek Gods Is a Test #shorts",
+   "description":"Your 10th birthday on Olympus. Apollo, Ares, Athena, Hermes... and Dad forgot.\nWatch your entire life as the child of Zeus on the channel: What If Zeus Was Your Dad?\n\n#shorts #GreekMythology #Zeus #Apollo #Athena",
+   "tags":["shorts","greek mythology","zeus","apollo","athena","ares","what if","ten minute lives"]},
+  {"id":"ep01-S3","status":"queued","file":"ep01-zeus/shorts/S3_bull.mp4","title":"When Your Dad Is Zeus... #shorts",
+   "description":"Bedtime stories with real lightning. Parents' day... as a bull.\nWatch your entire life as the child of Zeus on the channel: What If Zeus Was Your Dad?\n\n#shorts #GreekMythology #Zeus #Titans",
+   "tags":["shorts","greek mythology","zeus","titans","what if","ten minute lives"]},
+  {"id":"ep01-S4","status":"queued","file":"ep01-zeus/shorts/S4_promise.mp4","title":"Making Zeus Keep ONE Promise #shorts",
+   "description":"Zeus has never kept a promise in his life. You need him to keep one.\nWatch your entire life as the child of Zeus on the channel: What If Zeus Was Your Dad?\n\n#shorts #GreekMythology #Zeus #Styx",
+   "tags":["shorts","greek mythology","zeus","river styx","what if","ten minute lives"]}
+ ]
+}
