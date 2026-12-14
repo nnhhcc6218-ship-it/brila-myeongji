@@ -1,5 +1,5 @@
 {
- "_rules": "Windsor free plan = 1 YouTube upload/day (resets 00:00 PT = 17:00 KST). Upload the first item with status 'queued' to Windsor youtube account 199569 (verify channel_title == 'Ten Minute Lives') as PRIVATE, no publish_at. Then set status 'uploaded', video_id, uploaded_at, commit and push. Owner publishes manually after review. If an item has 'thumb', also try update_video_thumbnail (works only after channel phone verification; ignore failure).",
+ "_rules": "Windsor free plan = 1 YouTube upload/day (resets 00:00 PT = 17:00 KST). Daily at 17:20 KST upload the first item with status 'queued' to Windsor youtube account 199569 (verify channel_title == 'Ten Minute Lives') as PRIVATE with publish_at = item.publish_at (auto-scheduled public; owner reviews before and can cancel). If publish_at is missing or already in the past, upload private WITHOUT publish_at and tell the owner. If item has 'thumb', also try update_video_thumbnail (needs channel verification; ignore failure). Then set status 'uploaded', video_id, uploaded_at, commit and push. Fixed publish slots (KST): long-form Wed & Sat 05:00; Shorts Tue, Wed, Fri, Sat 09:00. Every item must be uploaded at least 1 day before its slot.",
  "raw_base": "https://raw.githubusercontent.com/nnhhcc6218-ship-it/brila-myeongji/ccr-882929f1-hylpnq/youtube/ten-minute-lives/",
  "items": [
   {
@@ -23,7 +23,8 @@
     "hermes",
     "what if",
     "ten minute lives"
-   ]
+   ],
+   "publish_at": "2026-12-16T09:00:00+09:00"
   },
   {
    "id": "ep01-S2",
@@ -40,7 +41,8 @@
     "ares",
     "what if",
     "ten minute lives"
-   ]
+   ],
+   "publish_at": "2026-12-18T09:00:00+09:00"
   },
   {
    "id": "ep02",
@@ -63,7 +65,8 @@
     "ten minute lives",
     "animated story",
     "your life as"
-   ]
+   ],
+   "publish_at": "2026-12-19T05:00:00+09:00"
   },
   {
    "id": "ep01-S3",
@@ -78,7 +81,8 @@
     "titans",
     "what if",
     "ten minute lives"
-   ]
+   ],
+   "publish_at": "2026-12-19T09:00:00+09:00"
   },
   {
    "id": "ep01-S4",
@@ -93,7 +97,8 @@
     "river styx",
     "what if",
     "ten minute lives"
-   ]
+   ],
+   "publish_at": "2026-12-22T09:00:00+09:00"
   }
  ]
 }
