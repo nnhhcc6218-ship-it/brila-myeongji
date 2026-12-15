@@ -11,7 +11,7 @@
   },
   {
    "id": "ep01-S1",
-   "status": "queued",
+   "status": "uploaded",
    "file": "ep01-zeus/shorts/S1_snakes.mp4",
    "title": "Your Stepmom Sent Snakes to Your Cradle #shorts",
    "description": "When your dad is Zeus, your stepmom is Hera... and she does NOT like you.\nWatch your entire life as the child of Zeus on the channel: What If Zeus Was Your Dad?\n\n#shorts #GreekMythology #Zeus #Hera #Hermes",
@@ -24,7 +24,9 @@
     "what if",
     "ten minute lives"
    ],
-   "publish_at": "2026-12-16T09:00:00+09:00"
+   "publish_at": "2026-12-16T09:00:00+09:00",
+   "video_id": "EIiGU8VJdMU",
+   "uploaded_at": "2026-12-15"
   },
   {
    "id": "ep01-S2",
