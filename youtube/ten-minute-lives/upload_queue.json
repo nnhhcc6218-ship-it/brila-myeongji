@@ -30,7 +30,7 @@
   },
   {
    "id": "ep01-S2",
-   "status": "queued",
+   "status": "uploaded",
    "file": "ep01-zeus/shorts/S2_birthday.mp4",
    "title": "Every Gift From the Greek Gods Is a Test #shorts",
    "description": "Your 10th birthday on Olympus. Apollo, Ares, Athena, Hermes... and Dad forgot.\nWatch your entire life as the child of Zeus on the channel: What If Zeus Was Your Dad?\n\n#shorts #GreekMythology #Zeus #Apollo #Athena",
@@ -44,7 +44,9 @@
     "what if",
     "ten minute lives"
    ],
-   "publish_at": "2026-12-18T09:00:00+09:00"
+   "publish_at": "2026-12-18T09:00:00+09:00",
+   "video_id": "7XUuYHALO0Y",
+   "uploaded_at": "2026-12-16"
   },
   {
    "id": "ep02",
