@@ -23,7 +23,7 @@ for l in L:
   i=l['i']; c=l['card']; inner=''
   if c=='title': inner='<div class="card"><div class="big">'+M['title_html']+'</div><div class="sub">Your entire life in 10 minutes.</div></div>'
   elif c.startswith('rating'):
-    n=int(c.split(':')[1]); inner=f'<div class="card"><div class="rate">DAD RATING</div><div class="stars">{"★"*n}<s>{"★"*(5-n)}</s></div></div>'
+    n=int(c.split(':')[1]); inner=f'<div class="card"><div class="rate">{M.get('rating_label','DAD RATING')}</div><div class="stars">{"★"*n}<s>{"★"*(5-n)}</s></div></div>'
   elif c=='end': inner='<div class="card"><div class="big" style="font-size:96px">Who should be<br>your parent <b>next?</b></div><div class="sub">Tell me in the comments &middot; Subscribe for another life</div></div>'
   elif c: inner=f'<div class="age">{c}</div>'
   h.append(f'<div class="f" id="z{i:02d}">{inner}<div class="wm">Ten Minute Lives</div><div class="cap"><span>{html.escape(l["text"])}</span></div></div>')
