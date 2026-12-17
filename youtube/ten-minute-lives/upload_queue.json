@@ -50,7 +50,7 @@
   },
   {
    "id": "ep02",
-   "status": "queued",
+   "status": "uploaded",
    "file": "ep02-hades/TenMinuteLives_EP02_Hades.mp4",
    "thumb": "ep02-hades/thumb.png",
    "title": "What If Hades Was Your Dad? (Your Entire Life)",
@@ -70,7 +70,10 @@
     "animated story",
     "your life as"
    ],
-   "publish_at": "2026-12-19T05:00:00+09:00"
+   "publish_at": "2026-12-19T05:00:00+09:00",
+   "video_id": "ID1l-SFFrfg",
+   "uploaded_at": "2026-12-17",
+   "thumb_set": true
   },
   {
    "id": "ep01-S3",
