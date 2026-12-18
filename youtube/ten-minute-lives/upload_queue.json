@@ -77,7 +77,7 @@
   },
   {
    "id": "ep01-S3",
-   "status": "queued",
+   "status": "uploaded",
    "file": "ep01-zeus/shorts/S3_bull.mp4",
    "title": "When Your Dad Is Zeus... #shorts",
    "description": "Bedtime stories with real lightning. Parents' day... as a bull.\nWatch your entire life as the child of Zeus on the channel: What If Zeus Was Your Dad?\n\n#shorts #GreekMythology #Zeus #Titans",
@@ -89,7 +89,9 @@
     "what if",
     "ten minute lives"
    ],
-   "publish_at": "2026-12-19T09:00:00+09:00"
+   "publish_at": "2026-12-19T09:00:00+09:00",
+   "video_id": "OFVlZJPQmpA",
+   "uploaded_at": "2026-12-18"
   },
   {
    "id": "ep01-S4",
