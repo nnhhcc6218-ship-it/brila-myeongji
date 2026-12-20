@@ -113,7 +113,7 @@
   },
   {
    "id": "ep03",
-   "status": "queued",
+   "status": "uploaded",
    "file": "ep03-medusa/TenMinuteLives_EP03_Medusa.mp4",
    "thumb": "ep03-medusa/thumb.png",
    "title": "What If Medusa Was Your Mom? (Your Entire Life)",
@@ -133,7 +133,10 @@
     "your life as",
     "medusa story"
    ],
-   "publish_at": "2026-12-23T05:00:00+09:00"
+   "publish_at": "2026-12-23T05:00:00+09:00",
+   "video_id": "zazlzmY16Jw",
+   "uploaded_at": "2026-12-20",
+   "thumb_set": true
   },
   {
    "id": "ep02-S1",
