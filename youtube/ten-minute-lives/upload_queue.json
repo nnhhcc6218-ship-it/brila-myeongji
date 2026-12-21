@@ -173,6 +173,30 @@
    "publish_at": "2026-12-25T09:00:00+09:00"
   },
   {
+   "id": "ep04",
+   "status": "queued",
+   "file": "ep04-poseidon/TenMinuteLives_EP04_Poseidon.mp4",
+   "thumb": "ep04-poseidon/thumb.png",
+   "title": "What If Poseidon Was Your Dad? (Your Entire Life)",
+   "description": "What if your dad was Poseidon, god of the sea?\nA pet hippocampus, a Cyclops for a big brother, storms every time Dad skips breakfast... and the day you have to stand between him and Odysseus.\nLive your entire life as Poseidon's kid, in under 10 minutes.\n\nWho should be your parent next? Athena? Apollo? Tell me in the comments 👇\n\n0:00 Born at the bottom of the sea\n0:40 Age 0 — A clam shell crib\n1:21 Age 3 — Riding a hippocampus\n1:34 Your big brother, the Cyclops\n1:54 Triton & the jellyfish\n2:15 Age 6 — When Dad is angry, the sea is angry\n2:54 Age 8 — Still mad about the olive tree\n3:35 Age 10 — The Earth Shaker & the seashell\n4:39 Age 13 — Odysseus and the Cyclops\n5:10 Dad's vow\n5:32 Age 15 — The shipwrecked hero\n6:32 Age 16 — Standing up to Dad\n7:12 Age 18 — The gentle wave\n8:06 The calm sea\n\n#GreekMythology #Poseidon #Odysseus #WhatIf #TenMinuteLives",
+   "tags": [
+    "greek mythology",
+    "poseidon",
+    "odysseus",
+    "cyclops",
+    "polyphemus",
+    "triton",
+    "what if",
+    "greek gods",
+    "mythology explained",
+    "the odyssey",
+    "ten minute lives",
+    "animated story",
+    "your life as"
+   ],
+   "publish_at": "2026-12-26T05:00:00+09:00"
+  },
+  {
    "id": "ep02-S3",
    "status": "queued",
    "file": "ep02-hades/shorts/H3_zeus.mp4",
@@ -205,6 +229,70 @@
     "ten minute lives"
    ],
    "publish_at": "2026-12-29T09:00:00+09:00"
+  },
+  {
+   "id": "ep03-S1",
+   "status": "queued",
+   "file": "ep03-medusa/shorts/M1_kevin.mp4",
+   "title": "My Babysitters Were Snakes #shorts",
+   "description": "Your babysitters are snakes. The big green one is Kevin. Kevin is very proud of this.\nWatch your entire life as the child of Medusa on the channel: What If Medusa Was Your Mom?\n\n#shorts #GreekMythology #Medusa #Snakes",
+   "tags": [
+    "shorts",
+    "greek mythology",
+    "medusa",
+    "snakes",
+    "what if",
+    "ten minute lives"
+   ],
+   "publish_at": "2026-12-30T09:00:00+09:00"
+  },
+  {
+   "id": "ep03-S2",
+   "status": "queued",
+   "file": "ep03-medusa/shorts/M2_market.mp4",
+   "title": "The Game Kids Play About My Mom #shorts",
+   "description": "You can look at Mom's reflection... and nothing happens. Then you hear what the other kids are playing.\nWatch your entire life as the child of Medusa on the channel: What If Medusa Was Your Mom?\n\n#shorts #GreekMythology #Medusa #Gorgon",
+   "tags": [
+    "shorts",
+    "greek mythology",
+    "medusa",
+    "gorgon",
+    "what if",
+    "ten minute lives"
+   ],
+   "publish_at": "2027-01-01T09:00:00+09:00"
+  },
+  {
+   "id": "ep03-S3",
+   "status": "queued",
+   "file": "ep03-medusa/shorts/M3_perseus.mp4",
+   "title": "I Stopped Perseus With a Mirror #shorts",
+   "description": "He has winged sandals, an invisibility helmet and a mirror shield. You have a little bronze mirror.\nWatch your entire life as the child of Medusa on the channel: What If Medusa Was Your Mom?\n\n#shorts #GreekMythology #Medusa #Perseus",
+   "tags": [
+    "shorts",
+    "greek mythology",
+    "medusa",
+    "perseus",
+    "what if",
+    "ten minute lives"
+   ],
+   "publish_at": "2027-01-02T09:00:00+09:00"
+  },
+  {
+   "id": "ep03-S4",
+   "status": "queued",
+   "file": "ep03-medusa/shorts/M4_blindfold.mp4",
+   "title": "Medusa Looks At Her Child For The First Time #shorts",
+   "description": "For eighteen years, Mom has worn a blindfold so she would never turn you to stone. Today you take it off.\nWatch your entire life as the child of Medusa on the channel: What If Medusa Was Your Mom?\n\n#shorts #GreekMythology #Medusa #Mom",
+   "tags": [
+    "shorts",
+    "greek mythology",
+    "medusa",
+    "medusa story",
+    "what if",
+    "ten minute lives"
+   ],
+   "publish_at": "2027-01-05T09:00:00+09:00"
   }
  ]
 }
