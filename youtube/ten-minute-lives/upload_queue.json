@@ -159,7 +159,7 @@
   },
   {
    "id": "ep02-S2",
-   "status": "queued",
+   "status": "uploaded",
    "file": "ep02-hades/shorts/H2_styx.mp4",
    "title": "Taking the River Styx to School #shorts",
    "description": "Charon checks your coin every morning. He's a professional.\nWatch your entire life as the child of Hades on the channel: What If Hades Was Your Dad?\n\n#shorts #GreekMythology #Charon #RiverStyx",
@@ -172,7 +172,9 @@
     "what if",
     "ten minute lives"
    ],
-   "publish_at": "2026-12-25T09:00:00+09:00"
+   "publish_at": "2026-12-25T09:00:00+09:00",
+   "video_id": "6sA0CoO40N0",
+   "uploaded_at": "2026-12-22"
   },
   {
    "id": "ep04",
