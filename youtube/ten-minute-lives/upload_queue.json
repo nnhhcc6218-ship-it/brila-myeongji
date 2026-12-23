@@ -178,7 +178,7 @@
   },
   {
    "id": "ep04",
-   "status": "queued",
+   "status": "uploaded",
    "file": "ep04-poseidon/TenMinuteLives_EP04_Poseidon.mp4",
    "thumb": "ep04-poseidon/thumb.png",
    "title": "What If Poseidon Was Your Dad? (Your Entire Life)",
@@ -198,7 +198,10 @@
     "animated story",
     "your life as"
    ],
-   "publish_at": "2026-12-26T05:00:00+09:00"
+   "publish_at": "2026-12-26T05:00:00+09:00",
+   "video_id": "vEqQxChaywI",
+   "uploaded_at": "2026-12-23",
+   "thumb_set": true
   },
   {
    "id": "ep02-S3",
