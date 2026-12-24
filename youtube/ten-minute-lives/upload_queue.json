@@ -205,7 +205,7 @@
   },
   {
    "id": "ep02-S3",
-   "status": "queued",
+   "status": "uploaded",
    "file": "ep02-hades/shorts/H3_zeus.mp4",
    "title": "When Uncle Zeus Visits the Underworld #shorts",
    "description": "He's loud. He's shiny. He sits on Dad's throne without asking.\nWatch your entire life as the child of Hades on the channel: What If Hades Was Your Dad?\n\n#shorts #GreekMythology #Zeus #Hades",
@@ -218,7 +218,9 @@
     "what if",
     "ten minute lives"
    ],
-   "publish_at": "2026-12-26T09:00:00+09:00"
+   "publish_at": "2026-12-26T09:00:00+09:00",
+   "video_id": "CGZJx3y-daw",
+   "uploaded_at": "2026-12-24"
   },
   {
    "id": "ep02-S4",
