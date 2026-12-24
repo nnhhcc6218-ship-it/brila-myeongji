@@ -1,0 +1,326 @@
+[
+ {
+  "i": 1,
+  "img": "01",
+  "card": "",
+  "text": "You start your life in a basket. On the marble steps of a temple, above the city of Athens. It's sunrise. And something is staring at you."
+ },
+ {
+  "i": 2,
+  "img": "01",
+  "card": "",
+  "text": "It's an owl. It looks at you. You look at it. It screams. And a few seconds later, the temple doors swing open."
+ },
+ {
+  "i": 3,
+  "img": "02",
+  "card": "",
+  "text": "Out comes a woman in full armor. Helmet, shield, spear. She has fought giants. She has won wars. And she has no idea how to hold a baby."
+ },
+ {
+  "i": 4,
+  "img": "02",
+  "card": "title",
+  "text": "Your mom is Athena. The goddess of wisdom, who is never, ever wrong. And this is your entire life."
+ },
+ {
+  "i": 5,
+  "img": "03",
+  "card": "AGE 0",
+  "text": "Age zero. Mom does not sing lullabies. Mom reads you battle strategy. Chapter one, how to surround an enemy. You fall asleep by chapter two."
+ },
+ {
+  "i": 6,
+  "img": "03",
+  "card": "",
+  "text": "You also have a babysitter. It's the owl. His name is Gerald. He can turn his head all the way around, so you get away with nothing."
+ },
+ {
+  "i": 7,
+  "img": "04",
+  "card": "",
+  "text": "Mom never had a childhood of her own. One day, Grandpa Zeus had a terrible headache. His skull split open, and out she jumped. Fully grown. Fully armed."
+ },
+ {
+  "i": 8,
+  "img": "04",
+  "card": "",
+  "text": "So when you cry, she asks what your plan is. When you spill your milk, she asks what you learned. You are four months old."
+ },
+ {
+  "i": 9,
+  "img": "05",
+  "card": "AGE 3",
+  "text": "Age three. Other kids stack blocks. You build a fortress, with two towers, and a secret exit. Mom walks around it slowly, with her arms crossed."
+ },
+ {
+  "i": 10,
+  "img": "05",
+  "card": "",
+  "text": "She says, the left wall is weak. Then she knocks it over with one finger. You cry. She says, good. Now build it better."
+ },
+ {
+  "i": 11,
+  "img": "05",
+  "card": "",
+  "text": "So you do. And when you're finished, she tries to push it again. It doesn't move. She almost smiles. Gerald faints."
+ },
+ {
+  "i": 12,
+  "img": "06",
+  "card": "",
+  "text": "Then there's the food. Mom invented the olive tree, and she is very proud of it. Breakfast is olives. Lunch is olives. Your birthday cake is olives."
+ },
+ {
+  "i": 13,
+  "img": "06",
+  "card": "rating:2",
+  "text": "Mom rating so far? Two stars. She's brilliant, she's brave, and she has never once said good job. Also, please, no more olives."
+ },
+ {
+  "i": 14,
+  "img": "07",
+  "card": "AGE 6",
+  "text": "Age six. School. The teacher asks everyone to make a little toy animal out of wood. You tell Mom. Her eyes light up. That's never a good sign."
+ },
+ {
+  "i": 15,
+  "img": "07",
+  "card": "",
+  "text": "The next morning, you arrive with a wooden horse. It is thirty feet tall. It has wheels. It has a hidden door, with room for forty soldiers."
+ },
+ {
+  "i": 16,
+  "img": "07",
+  "card": "",
+  "text": "The teacher asks what the soldiers are for. You say, in case of a pop quiz. You get an A. A few years later, somebody steals the idea."
+ },
+ {
+  "i": 17,
+  "img": "08",
+  "card": "",
+  "text": "On weekends, the family comes over for game night. Uncle Ares is the god of war, too. But he fights with his muscles. Mom fights with her brain."
+ },
+ {
+  "i": 18,
+  "img": "08",
+  "card": "",
+  "text": "He has lost to her nine hundred and twelve times. Every time, he flips the table. Mom now buys tables in packs of ten."
+ },
+ {
+  "i": 19,
+  "img": "08",
+  "card": "AGE 8",
+  "text": "Age eight. You ask Mom, have you ever lost at anything? She thinks about it for a long time. Then she says, no. And she goes back to her scroll."
+ },
+ {
+  "i": 20,
+  "img": "08",
+  "card": "",
+  "text": "You start to notice that everybody laughs at game night, except her. She's always three moves ahead. It looks a little bit lonely up there."
+ },
+ {
+  "i": 21,
+  "img": "09",
+  "card": "AGE 10",
+  "text": "Age ten. A girl named Arachne says she can weave better than Mom. The whole city goes quiet. Nobody says that. Nobody has ever said that."
+ },
+ {
+  "i": 22,
+  "img": "09",
+  "card": "",
+  "text": "So they have a contest. Two looms. One day. Their hands move so fast, you can't even see the thread. Mom's work is perfect. Of course it is."
+ },
+ {
+  "i": 23,
+  "img": "09",
+  "card": "",
+  "text": "Then you look at Arachne's. And your stomach drops. Because it's beautiful. It's funny. It's alive. And it's better. You look at Mom. She knows it, too."
+ },
+ {
+  "i": 24,
+  "img": "10",
+  "card": "",
+  "text": "The goddess who is never wrong has no plan for this. She gets angry. There's a flash of light. And where Arachne was standing, there's a tiny spider."
+ },
+ {
+  "i": 25,
+  "img": "10",
+  "card": "",
+  "text": "Nobody says a word. You kneel down, and you hold out your hand. The little spider climbs into it. She's shaking. You put her in your pocket."
+ },
+ {
+  "i": 26,
+  "img": "10",
+  "card": "rating:1",
+  "text": "You ask, Mom, was she wrong? And Mom says, go to bed. Mom rating at age ten? One star. It's the first night you're afraid of her."
+ },
+ {
+  "i": 27,
+  "img": "11",
+  "card": "AGE 13",
+  "text": "Age thirteen. You're not a genius. You figured that out a while ago. You try and you try, and one day, you fail a test. Really fail it."
+ },
+ {
+  "i": 28,
+  "img": "11",
+  "card": "",
+  "text": "You hide in the storage room, behind the old shields. Your only company is Arachne, who lives up there now. She weaves you a tiny handkerchief. It helps."
+ },
+ {
+  "i": 29,
+  "img": "11",
+  "card": "",
+  "text": "You think, if Mom is perfect, and I'm not, then maybe something went wrong with me. And that's when you see it. An old basket, on the top shelf."
+ },
+ {
+  "i": 30,
+  "img": "12",
+  "card": "",
+  "text": "Inside, there's a baby blanket. And a note, in handwriting you don't know. It says, please take care of this child. I can't."
+ },
+ {
+  "i": 31,
+  "img": "12",
+  "card": "",
+  "text": "You read it four times. You weren't born from a god. You didn't jump out of anybody's head. Somebody left you on the steps."
+ },
+ {
+  "i": 32,
+  "img": "12",
+  "card": "",
+  "text": "And suddenly it all makes sense. Why you're not a genius. Why you're not strong. You're not really hers. You never were."
+ },
+ {
+  "i": 33,
+  "img": "13",
+  "card": "AGE 15",
+  "text": "Age fifteen. You've kept that secret for two years. Then one night, in the middle of a fight about homework, it just comes out."
+ },
+ {
+  "i": 34,
+  "img": "13",
+  "card": "",
+  "text": "You drop the basket at her feet, and you say, is this why you're never proud of me? And for the first time in your life, Mom has no answer."
+ },
+ {
+  "i": 35,
+  "img": "13",
+  "card": "",
+  "text": "She takes off her helmet. You've almost never seen her without it. She looks smaller. She sits down on the floor, next to the basket."
+ },
+ {
+  "i": 36,
+  "img": "14",
+  "card": "",
+  "text": "She says, the day I found you, I made a plan. I would keep you safe for one night, and in the morning, I would find you a real mother."
+ },
+ {
+  "i": 37,
+  "img": "14",
+  "card": "",
+  "text": "But that night, you had a fever. I know everything there is to know, and I didn't know what to do. So I held you. All night. I didn't put you down once."
+ },
+ {
+  "i": 38,
+  "img": "14",
+  "card": "",
+  "text": "In the morning, somebody came to take you. And I said no. It was the only decision I ever made without thinking. And it's the best one."
+ },
+ {
+  "i": 39,
+  "img": "13",
+  "card": "",
+  "text": "Then she says, I push you because I'm scared. I know how to win a war. I don't know how to be somebody's mom. I thought you'd notice."
+ },
+ {
+  "i": 40,
+  "img": "13",
+  "card": "",
+  "text": "You did notice. You thought it was you. So you both sit there on the floor, until the candles burn out. And you talk. For the first time, you really talk."
+ },
+ {
+  "i": 41,
+  "img": "15",
+  "card": "AGE 16",
+  "text": "Age sixteen. Game night. You're playing Mom, and you make a move so stupid that she stops and stares at it. She can't work out your plan."
+ },
+ {
+  "i": 42,
+  "img": "15",
+  "card": "",
+  "text": "There is no plan. You just liked the little horse. Nine moves later, by complete accident, you win. The room goes silent. Ares drops his drink."
+ },
+ {
+  "i": 43,
+  "img": "15",
+  "card": "",
+  "text": "And Mom laughs. Out loud. So hard, her helmet falls off. She lost. And nothing terrible happened. The sky is still there. She wants to play again."
+ },
+ {
+  "i": 44,
+  "img": "16",
+  "card": "",
+  "text": "The next morning, you take a deep breath, and you open your pocket. Mom looks at the spider. The spider looks at Mom. It has been six years."
+ },
+ {
+  "i": 45,
+  "img": "16",
+  "card": "",
+  "text": "And the goddess of wisdom kneels down on the floor, and says the three hardest words she has ever said. I was wrong."
+ },
+ {
+  "i": 46,
+  "img": "16",
+  "card": "",
+  "text": "She can't undo it. Gods never can. There's another girl, on an island far away, with snakes for hair, who knows that better than anyone."
+ },
+ {
+  "i": 47,
+  "img": "16",
+  "card": "",
+  "text": "But she carries in a loom, and she says, teach me. So every Tuesday, a goddess takes weaving lessons from a spider. She's terrible at the funny parts."
+ },
+ {
+  "i": 48,
+  "img": "17",
+  "card": "AGE 18",
+  "text": "Age eighteen. You're leaving home. Mom has packed you a map, a second map, a shield, and forty jars of olives. Gerald is pretending he has something in his eye."
+ },
+ {
+  "i": 49,
+  "img": "17",
+  "card": "",
+  "text": "You ask her, so what's the plan? Where do I go? What am I supposed to become? And you wait, because she always has the answer."
+ },
+ {
+  "i": 50,
+  "img": "17",
+  "card": "",
+  "text": "She fixes your collar, and she says, I don't know. I can't wait to find out. Then she holds you. And this time, she knows exactly how."
+ },
+ {
+  "i": 51,
+  "img": "17",
+  "card": "",
+  "text": "And very quietly, so that Gerald can't hear, she says it. Good job. It took her eighteen years. You'll remember it for all the rest."
+ },
+ {
+  "i": 52,
+  "img": "01",
+  "card": "",
+  "text": "Years later, you walk back up those marble steps to visit. There's a basket by the door. It's old, and it's empty, and it's full of fresh flowers."
+ },
+ {
+  "i": 53,
+  "img": "02",
+  "card": "rating:5",
+  "text": "She wasn't perfect. She was so much better than that. She chose you, and then she learned how. Mom rating, five stars. Even with the olives."
+ },
+ {
+  "i": 54,
+  "img": "17",
+  "card": "end",
+  "text": "That was your entire life as the child of Athena. So who should be your parent next? Apollo? Ares? Tell me in the comments. And I'll see you in your next life."
+ }
+]

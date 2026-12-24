@@ -238,6 +238,30 @@
    "publish_at": "2026-12-29T09:00:00+09:00"
   },
   {
+   "id": "ep05",
+   "status": "queued",
+   "file": "ep05-athena/TenMinuteLives_EP05_Athena.mp4",
+   "thumb": "ep05-athena/thumb.png",
+   "title": "What If Athena Was Your Mom? (Your Entire Life)",
+   "description": "What if your mom was Athena, the goddess who is never, ever wrong?\nBattle plans for bedtime stories, an owl for a babysitter, a birthday cake made of olives... and the old basket you were never supposed to find.\nLive your entire life as Athena's kid, in under 10 minutes.\n\nWho should be your parent next? Apollo? Ares? Tell me in the comments 👇\n\n0:00 A basket on the temple steps\n0:39 Age 0 — Bedtime battle plans\n1:23 Age 3 — The fortress test\n1:53 Olives for breakfast, lunch and birthday\n2:16 Age 6 — The wooden horse\n2:51 Game night with Ares\n3:12 Age 8 — Has Mom ever lost?\n3:34 Age 10 — Arachne's challenge\n4:40 Age 13 — The basket on the shelf\n5:41 Age 15 — \"Is this why?\"\n6:10 The night she found you\n7:00 Age 16 — The accidental win\n7:35 The three hardest words\n8:16 Age 18 — Leaving home\n\n#GreekMythology #Athena #Arachne #WhatIf #TenMinuteLives",
+   "tags": [
+    "greek mythology",
+    "athena",
+    "arachne",
+    "ares",
+    "zeus",
+    "trojan horse",
+    "what if",
+    "greek gods",
+    "mythology explained",
+    "ten minute lives",
+    "animated story",
+    "your life as",
+    "athena story"
+   ],
+   "publish_at": "2026-12-30T05:00:00+09:00"
+  },
+  {
    "id": "ep03-S1",
    "status": "queued",
    "file": "ep03-medusa/shorts/M1_kevin.mp4",
@@ -300,6 +324,70 @@
     "ten minute lives"
    ],
    "publish_at": "2027-01-05T09:00:00+09:00"
+  },
+  {
+   "id": "ep04-S1",
+   "status": "queued",
+   "file": "ep04-poseidon/shorts/P1_brothers.mp4",
+   "title": "My Big Brother Is a Cyclops #shorts",
+   "description": "He's as tall as a lighthouse, he has one eye, and he cries when the tide takes his sandcastles.\nWatch your entire life as the child of Poseidon on the channel: What If Poseidon Was Your Dad?\n\n#shorts #GreekMythology #Poseidon #Cyclops",
+   "tags": [
+    "shorts",
+    "greek mythology",
+    "poseidon",
+    "cyclops",
+    "what if",
+    "ten minute lives"
+   ],
+   "publish_at": "2027-01-06T09:00:00+09:00"
+  },
+  {
+   "id": "ep04-S2",
+   "status": "queued",
+   "file": "ep04-poseidon/shorts/P2_storm.mp4",
+   "title": "When Poseidon Misses Breakfast #shorts",
+   "description": "Somebody forgot Dad's breakfast. By lunch, there are forty foot waves.\nWatch your entire life as the child of Poseidon on the channel: What If Poseidon Was Your Dad?\n\n#shorts #GreekMythology #Poseidon #Athena",
+   "tags": [
+    "shorts",
+    "greek mythology",
+    "poseidon",
+    "poseidon story",
+    "what if",
+    "ten minute lives"
+   ],
+   "publish_at": "2027-01-08T09:00:00+09:00"
+  },
+  {
+   "id": "ep04-S3",
+   "status": "queued",
+   "file": "ep04-poseidon/shorts/P3_shell.mp4",
+   "title": "How to Stop Poseidon's Earthquake #shorts",
+   "description": "The whole palace is shaking. You walk right up to him with a seashell.\nWatch your entire life as the child of Poseidon on the channel: What If Poseidon Was Your Dad?\n\n#shorts #GreekMythology #Poseidon #EarthShaker",
+   "tags": [
+    "shorts",
+    "greek mythology",
+    "poseidon",
+    "earth shaker",
+    "what if",
+    "ten minute lives"
+   ],
+   "publish_at": "2027-01-09T09:00:00+09:00"
+  },
+  {
+   "id": "ep04-S4",
+   "status": "queued",
+   "file": "ep04-poseidon/shorts/P4_wave.mp4",
+   "title": "I Asked Poseidon to Let Odysseus Go #shorts",
+   "description": "He blinded your brother. And you're asking Dad to let him go home.\nWatch your entire life as the child of Poseidon on the channel: What If Poseidon Was Your Dad?\n\n#shorts #GreekMythology #Poseidon #Odysseus",
+   "tags": [
+    "shorts",
+    "greek mythology",
+    "poseidon",
+    "odysseus",
+    "what if",
+    "ten minute lives"
+   ],
+   "publish_at": "2027-01-12T09:00:00+09:00"
   }
  ]
 }
