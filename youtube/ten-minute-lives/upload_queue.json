@@ -224,7 +224,7 @@
   },
   {
    "id": "ep02-S4",
-   "status": "queued",
+   "status": "uploaded",
    "file": "ep02-hades/shorts/H4_helm.mp4",
    "title": "Hades Gave Me the Helm of Darkness #shorts",
    "description": "Nobody gets to make you feel small. Dad's gift: invisibility.\nWatch your entire life as the child of Hades on the channel: What If Hades Was Your Dad?\n\n#shorts #GreekMythology #Hades #HelmOfDarkness",
@@ -237,7 +237,9 @@
     "what if",
     "ten minute lives"
    ],
-   "publish_at": "2026-12-29T09:00:00+09:00"
+   "publish_at": "2026-12-29T09:00:00+09:00",
+   "video_id": "rqE_FN9HT3w",
+   "uploaded_at": "2026-12-25"
   },
   {
    "id": "ep05",
