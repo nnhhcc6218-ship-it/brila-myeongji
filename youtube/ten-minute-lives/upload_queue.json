@@ -243,7 +243,7 @@
   },
   {
    "id": "ep05",
-   "status": "queued",
+   "status": "uploaded",
    "file": "ep05-athena/TenMinuteLives_EP05_Athena.mp4",
    "thumb": "ep05-athena/thumb.png",
    "title": "What If Athena Was Your Mom? (Your Entire Life)",
@@ -263,7 +263,9 @@
     "your life as",
     "athena story"
    ],
-   "publish_at": "2026-12-30T05:00:00+09:00"
+   "publish_at": "2026-12-30T05:00:00+09:00",
+   "video_id": "30V-0Z7tiU0",
+   "uploaded_at": "2026-12-26"
   },
   {
    "id": "ep03-S1",
