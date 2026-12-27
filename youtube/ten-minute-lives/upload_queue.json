@@ -269,7 +269,7 @@
   },
   {
    "id": "ep03-S1",
-   "status": "queued",
+   "status": "uploaded",
    "file": "ep03-medusa/shorts/M1_kevin.mp4",
    "title": "My Babysitters Were Snakes #shorts",
    "description": "Your babysitters are snakes. The big green one is Kevin. Kevin is very proud of this.\nWatch your entire life as the child of Medusa on the channel: What If Medusa Was Your Mom?\n\n#shorts #GreekMythology #Medusa #Snakes",
@@ -281,7 +281,9 @@
     "what if",
     "ten minute lives"
    ],
-   "publish_at": "2026-12-30T09:00:00+09:00"
+   "publish_at": "2026-12-30T09:00:00+09:00",
+   "video_id": "whewh-sTqRw",
+   "uploaded_at": "2026-12-27"
   },
   {
    "id": "ep03-S2",
