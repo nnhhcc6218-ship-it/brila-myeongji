@@ -287,7 +287,7 @@
   },
   {
    "id": "ep03-S2",
-   "status": "queued",
+   "status": "uploaded",
    "file": "ep03-medusa/shorts/M2_market.mp4",
    "title": "The Game Kids Play About My Mom #shorts",
    "description": "You can look at Mom's reflection... and nothing happens. Then you hear what the other kids are playing.\nWatch your entire life as the child of Medusa on the channel: What If Medusa Was Your Mom?\n\n#shorts #GreekMythology #Medusa #Gorgon",
@@ -299,7 +299,9 @@
     "what if",
     "ten minute lives"
    ],
-   "publish_at": "2027-01-01T09:00:00+09:00"
+   "publish_at": "2027-01-01T09:00:00+09:00",
+   "video_id": "MeWsE4S9x_U",
+   "uploaded_at": "2026-12-28"
   },
   {
    "id": "ep06",
