@@ -302,6 +302,31 @@
    "publish_at": "2027-01-01T09:00:00+09:00"
   },
   {
+   "id": "ep06",
+   "status": "queued",
+   "file": "ep06-ares/TenMinuteLives_EP06_Ares.mp4",
+   "thumb": "ep06-ares/thumb.png",
+   "title": "What If Ares Was Your Dad? (Your Entire Life)",
+   "description": "What if your dad was Ares, the god of war, and the most hated god on Olympus?\nA shield for a crib, a vulture named Steve, eleven chickens and zero victories... and a bronze jar with scratches on the inside.\nLive your entire life as Ares's kid, in under 10 minutes.\n\nWho should be your parent next? Apollo? Loki? Tell me in the comments 👇\n\n0:00 Born on a battlefield\n0:42 Age 0 — Babysat by Fear and Panic\n1:15 Age 3 — The chicken incident\n1:39 Age 6 — Sports day\n2:14 Age 8 — The animal hospital\n2:48 Family dinner on Olympus\n3:17 Age 10 — The bronze jar\n4:09 Why he sleeps sitting up\n4:40 Age 13 — The first murder trial\n5:38 Age 15 — \"I don't want it\"\n6:18 Age 16 — A tent between two armies\n6:49 The scream\n7:38 Age 18 — Alone in the middle\n8:27 What people do without a war\n\n#GreekMythology #Ares #GodOfWar #WhatIf #TenMinuteLives",
+   "tags": [
+    "greek mythology",
+    "ares",
+    "god of war",
+    "athena",
+    "zeus",
+    "trojan war",
+    "mars",
+    "what if",
+    "greek gods",
+    "mythology explained",
+    "ten minute lives",
+    "animated story",
+    "your life as",
+    "ares story"
+   ],
+   "publish_at": "2027-01-02T05:00:00+09:00"
+  },
+  {
    "id": "ep03-S3",
    "status": "queued",
    "file": "ep03-medusa/shorts/M3_perseus.mp4",
@@ -396,6 +421,70 @@
     "ten minute lives"
    ],
    "publish_at": "2027-01-12T09:00:00+09:00"
+  },
+  {
+   "id": "ep05-S1",
+   "status": "queued",
+   "file": "ep05-athena/shorts/A1_horse.mp4",
+   "title": "I Brought a Trojan Horse to School #shorts",
+   "description": "The teacher asked for a little wooden toy. Your mom is Athena. It got out of hand.\nWatch your entire life as the child of Athena on the channel: What If Athena Was Your Mom?\n\n#shorts #GreekMythology #Athena",
+   "tags": [
+    "shorts",
+    "greek mythology",
+    "athena",
+    "trojan horse",
+    "what if",
+    "ten minute lives"
+   ],
+   "publish_at": "2027-01-13T09:00:00+09:00"
+  },
+  {
+   "id": "ep05-S2",
+   "status": "queued",
+   "file": "ep05-athena/shorts/A2_arachne.mp4",
+   "title": "The Day Athena Lost to a Mortal Girl #shorts",
+   "description": "A mortal girl challenged Athena to a weaving contest. You were in the front row.\nWatch your entire life as the child of Athena on the channel: What If Athena Was Your Mom?\n\n#shorts #GreekMythology #Athena #Arachne",
+   "tags": [
+    "shorts",
+    "greek mythology",
+    "athena",
+    "arachne",
+    "what if",
+    "ten minute lives"
+   ],
+   "publish_at": "2027-01-15T09:00:00+09:00"
+  },
+  {
+   "id": "ep05-S3",
+   "status": "queued",
+   "file": "ep05-athena/shorts/A3_night.mp4",
+   "title": "Athena Was Supposed to Give Me Away #shorts",
+   "description": "You were left in a basket on the temple steps. She was supposed to give you away.\nWatch your entire life as the child of Athena on the channel: What If Athena Was Your Mom?\n\n#shorts #GreekMythology #Athena",
+   "tags": [
+    "shorts",
+    "greek mythology",
+    "athena",
+    "athena story",
+    "what if",
+    "ten minute lives"
+   ],
+   "publish_at": "2027-01-16T09:00:00+09:00"
+  },
+  {
+   "id": "ep05-S4",
+   "status": "queued",
+   "file": "ep05-athena/shorts/A4_wrong.mp4",
+   "title": "I Beat Athena by Complete Accident #shorts",
+   "description": "Nobody has ever beaten the goddess of wisdom. Then you did. By accident.\nWatch your entire life as the child of Athena on the channel: What If Athena Was Your Mom?\n\n#shorts #GreekMythology #Athena",
+   "tags": [
+    "shorts",
+    "greek mythology",
+    "athena",
+    "greek gods",
+    "what if",
+    "ten minute lives"
+   ],
+   "publish_at": "2027-01-19T09:00:00+09:00"
   }
  ]
 }

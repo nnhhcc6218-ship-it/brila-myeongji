@@ -1,11 +1,12 @@
 import subprocess,json,os
+from concurrent.futures import ThreadPoolExecutor
 import sys
 E=sys.argv[1]; OUT=sys.argv[2]; S='/tmp/claude-0/s/326163328685/scratchpad'
 seg=f'{S}/zseg_'+os.path.basename(E); os.makedirs(seg,exist_ok=True)
 def dur(f): return float(subprocess.check_output(['ffprobe','-v','error','-show_entries','format=duration','-of','csv=p=0',f]))
 L=json.load(open(E+'/lines.json')); M=json.load(open(E+'/meta.json')) if os.path.exists(E+'/meta.json') else {'flash':True}; lst=[]
-bgmap={'title':'02','rating':'05'}
-for n,l in enumerate(L):
+def render(nl):
+  n,l=nl
   i=l['i']; a=f"{E}/voice/{i:02d}.wav"; D=round(dur(a)+0.75+(1.2 if i==len(L) else 0)+(0.9 if l['card'] else 0),2); fr=int(D*30)
   img=l['img']
   k=n%4; sp=round(0.14/fr,6)
@@ -27,7 +28,8 @@ for n,l in enumerate(L):
   out=f'{seg}/{i:02d}.mp4'
   subprocess.run(['ffmpeg','-y','-v','error','-loop','1','-framerate','30','-i',f'{E}/frames/{img}.png','-i',f'{S}/zcap/z{i:02d}.png','-i',a,
     '-filter_complex',vf,'-map','[v]','-map','[a]','-t',str(D),'-c:v','libx264','-preset','medium','-crf','19','-r','30','-c:a','aac','-b:a','192k',out],check=True)
-  lst.append(f"file '{out}'")
+  return f"file '{out}'"
+with ThreadPoolExecutor(3) as ex: lst=list(ex.map(render,enumerate(L)))
 open(f'{seg}/list.txt','w').write('\n'.join(lst))
 subprocess.run(['ffmpeg','-y','-v','error','-f','concat','-safe','0','-i',f'{seg}/list.txt','-c','copy',f'{seg}/voiceonly.mp4'],check=True)
 T=dur(f'{seg}/voiceonly.mp4')
