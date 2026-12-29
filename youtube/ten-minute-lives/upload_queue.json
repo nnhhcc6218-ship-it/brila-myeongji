@@ -305,7 +305,7 @@
   },
   {
    "id": "ep06",
-   "status": "queued",
+   "status": "uploaded",
    "file": "ep06-ares/TenMinuteLives_EP06_Ares.mp4",
    "thumb": "ep06-ares/thumb.png",
    "title": "What If Ares Was Your Dad? (Your Entire Life)",
@@ -326,7 +326,9 @@
     "your life as",
     "ares story"
    ],
-   "publish_at": "2027-01-02T05:00:00+09:00"
+   "publish_at": "2027-01-02T05:00:00+09:00",
+   "video_id": "IMp1iyvfpgA",
+   "uploaded_at": "2026-12-29"
   },
   {
    "id": "ep03-S3",
