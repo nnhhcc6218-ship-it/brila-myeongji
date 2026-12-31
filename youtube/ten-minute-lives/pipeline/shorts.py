@@ -22,7 +22,8 @@ for s in SH:
   for k,i in enumerate(s['lines']):
     l=L[i]; age=f'<div class="age">{l["card"]}</div>' if l['card'].startswith('AGE') else ''
     wm='Full life: '+FULL if k==len(s['lines'])-1 else 'Ten Minute Lives'
-    h.append(f'<div class="f" id="v{i:02d}"><div class="g"></div><div class="hook">{s["hook"]}</div>{age}<div class="cap"><span>{html.escape(l["text"])}</span></div><div class="wm">{wm}</div></div>')
+    y=s.get("cap_top",{}).get(str(i)); ct=f' style="top:{y}px"' if y else ''; wt=f' style="top:{y-70}px"' if y else ''  # optional per-line caption height
+    h.append(f'<div class="f" id="v{i:02d}"><div class="g"></div><div class="hook">{s["hook"]}</div>{age}<div class="cap"{ct}><span>{html.escape(l["text"])}</span></div><div class="wm"{wt}>{wm}</div></div>')
   open(f'{d}/ov.html','w').write(''.join(h)+'</body></html>')
   subprocess.run(['node',f'{HERE}/zshot_v.js',f'{d}/ov.html',d],check=True)
   lst=[]
