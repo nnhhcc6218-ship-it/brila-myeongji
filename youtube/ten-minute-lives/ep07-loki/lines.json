@@ -1,0 +1,326 @@
+[
+ {
+  "i": 1,
+  "img": "01",
+  "card": "",
+  "text": "You are born on the longest night of the year, in a little house at the edge of the world. You open your eyes. And three monsters are looking at you."
+ },
+ {
+  "i": 2,
+  "img": "01",
+  "card": "",
+  "text": "One is a wolf puppy the size of a cow. One is a snake. And one is a girl who's half alive, and half... not. She says, hi. We're your family."
+ },
+ {
+  "i": 3,
+  "img": "02",
+  "card": "",
+  "text": "Then a man with red hair picks you up. He grins, and he says, this baby looks nothing like me. And right away, your hair turns red. He says, that one was a lie."
+ },
+ {
+  "i": 4,
+  "img": "02",
+  "card": "title",
+  "text": "Your dad is Loki. The god of tricks, the god of lies. And this is your entire life."
+ },
+ {
+  "i": 5,
+  "img": "03",
+  "card": "AGE 0",
+  "text": "Age zero. Your babysitter is a horse with eight legs. He's also your brother. Dad is his mom. Nobody will explain this to you. Ever."
+ },
+ {
+  "i": 6,
+  "img": "03",
+  "card": "",
+  "text": "The wolf is Fenrir. He sleeps under your crib. The girl is Hel. She sings to you. The snake is Jormungandr. Nobody can spell that. You call him Jory."
+ },
+ {
+  "i": 7,
+  "img": "03",
+  "card": "",
+  "text": "And your mom is Sigyn. She always knows when Dad is lying. She says it's easy. His mouth is moving."
+ },
+ {
+  "i": 8,
+  "img": "04",
+  "card": "AGE 3",
+  "text": "Age three. Hide and seek with Dad is impossible. He's been the chair. He's been the soup. Once, you looked for two days, and he was your left shoe."
+ },
+ {
+  "i": 9,
+  "img": "04",
+  "card": "",
+  "text": "So you look for the one thing he can't change. His eyes. They're green, and they're always laughing. You point at a fish in the river, and you say, found you."
+ },
+ {
+  "i": 10,
+  "img": "04",
+  "card": "rating:4",
+  "text": "The fish looks very proud. Dad rating so far? Four stars. He lost one star for the shoe."
+ },
+ {
+  "i": 11,
+  "img": "05",
+  "card": "AGE 5",
+  "text": "Age five. One night, there's a knock on the door. It's Odin, the king of the gods. He has one eye, two ravens, and a prophecy. And he brought soldiers."
+ },
+ {
+  "i": 12,
+  "img": "05",
+  "card": "",
+  "text": "The prophecy says Loki's children will end the world. So they throw Jory into the sea. They send Hel down to the land of the dead. They drag Fenrir away on a chain."
+ },
+ {
+  "i": 13,
+  "img": "05",
+  "card": "",
+  "text": "Then Odin looks at you. He asks, and whose child is this? And your dad, who loves you, laughs out loud. He says, that? That's nobody. The neighbors left it here."
+ },
+ {
+  "i": 14,
+  "img": "05",
+  "card": "",
+  "text": "Odin shrugs, and he goes. The house is so quiet. You wait for Dad to say he didn't mean it. But he's just staring at the door."
+ },
+ {
+  "i": 15,
+  "img": "06",
+  "card": "AGE 6",
+  "text": "Age six. Dad takes you to dinner in Asgard, the home of the gods. Somebody asks, who's the kid? And Dad says, nobody."
+ },
+ {
+  "i": 16,
+  "img": "06",
+  "card": "",
+  "text": "So that's your name now. Nobody. Thor says, pass the meat to Nobody. Then he laughs for ten minutes. Thor is very strong. That's the nicest thing you can say about it."
+ },
+ {
+  "i": 17,
+  "img": "06",
+  "card": "rating:1",
+  "text": "Every dinner, every year, it's the same. Dad never tells them. Not one time. Dad rating? One star."
+ },
+ {
+  "i": 18,
+  "img": "07",
+  "card": "AGE 8",
+  "text": "Age eight. A giant steals Thor's hammer. He'll only give it back if he can marry the goddess Freya. Freya says no. She says it with a chair."
+ },
+ {
+  "i": 19,
+  "img": "07",
+  "card": "",
+  "text": "So Dad has the best idea anyone has ever had. Thor puts on the wedding dress. Dad is the bridesmaid. And you get to hold the flowers."
+ },
+ {
+  "i": 20,
+  "img": "07",
+  "card": "",
+  "text": "The bride eats a whole ox, and eight salmon. The giant says, wow. Dad says, she's been so excited, she hasn't eaten in a week. And the giant believes him!"
+ },
+ {
+  "i": 21,
+  "img": "07",
+  "card": "",
+  "text": "Thor gets his hammer back. The wedding ends early. On the way home, Dad carries you on his shoulders, and you laugh so hard that you forget to be sad."
+ },
+ {
+  "i": 22,
+  "img": "08",
+  "card": "AGE 10",
+  "text": "Age ten. You find a map in Dad's boot. You take a boat to an island in the middle of a black lake. And there's Fenrir. He's as big as a hill now."
+ },
+ {
+  "i": 23,
+  "img": "08",
+  "card": "",
+  "text": "The gods tied him up with a magic ribbon. It's made of the sound of a cat's footsteps, and the breath of a fish. He can't break it. He's tried every day."
+ },
+ {
+  "i": 24,
+  "img": "08",
+  "card": "",
+  "text": "He could swallow you in one bite. He puts his nose on your chest, and he cries. And then you see it, next to his paw. A blanket. A fresh bone. And a single red hair."
+ },
+ {
+  "i": 25,
+  "img": "09",
+  "card": "",
+  "text": "On the way back, something huge comes up under the boat. An eye as big as the moon. It's Jory. He's so long now that he goes all the way around the world."
+ },
+ {
+  "i": 26,
+  "img": "09",
+  "card": "",
+  "text": "He can't come home. He doesn't fit. But he pushes your boat, very gently, back to the beach. And he waves with his tail. It causes a small flood."
+ },
+ {
+  "i": 27,
+  "img": "10",
+  "card": "AGE 13",
+  "text": "Age thirteen. You walk down, for nine days, to the land of the dead. Your sister is the queen here. She has a throne, and a dog. She makes you soup. It's cold."
+ },
+ {
+  "i": 28,
+  "img": "10",
+  "card": "",
+  "text": "You tell her, Dad says I'm nobody. And Hel says, he comes here every winter. He's not allowed. Do you know what he talks about?"
+ },
+ {
+  "i": 29,
+  "img": "10",
+  "card": "",
+  "text": "She says, you. For hours. Your first tooth. Your terrible singing. Then she stops, like she's said too much. She says, ask him why. But ask him when he can't run."
+ },
+ {
+  "i": 30,
+  "img": "11",
+  "card": "AGE 15",
+  "text": "Age fifteen. You can't wait anymore. You stand in the kitchen, and you say, tell them who I am. One time. Tell them I'm yours. And Dad smiles, and he makes a joke."
+ },
+ {
+  "i": 31,
+  "img": "11",
+  "card": "",
+  "text": "You say, stop it. Are you ashamed of me? And for one second, his whole face changes. Then the smile comes back. He says, don't be silly. You're nobody."
+ },
+ {
+  "i": 32,
+  "img": "11",
+  "card": "",
+  "text": "You've heard it a thousand times. But never at home. You pick up your coat. He doesn't stop you. His hands are shaking. You're too angry to see it."
+ },
+ {
+  "i": 33,
+  "img": "12",
+  "card": "AGE 16",
+  "text": "Age sixteen. There's a great feast in Asgard. The gods are laughing about the wolf on the island. And your dad stands up, and he does something terrible."
+ },
+ {
+  "i": 34,
+  "img": "12",
+  "card": "",
+  "text": "He tells the truth. About all of them. Who cheated. Who ran away. Who cried. One god at a time. And nobody can say that he's lying."
+ },
+ {
+  "i": 35,
+  "img": "12",
+  "card": "",
+  "text": "Then he looks at Odin. He says, you were so scared of three children that you made them into monsters. The hall goes quiet."
+ },
+ {
+  "i": 36,
+  "img": "12",
+  "card": "",
+  "text": "All his life, he lied to them, and they gave him wine. He told the truth for five minutes. And they put him in chains."
+ },
+ {
+  "i": 37,
+  "img": "13",
+  "card": "",
+  "text": "They tie him to a rock, in a cave, deep under the ground. They hang a snake above his face. The poison falls, one drop at a time."
+ },
+ {
+  "i": 38,
+  "img": "13",
+  "card": "",
+  "text": "But your mom is there. She's holding a bowl over his head. She's been standing there for days. When the bowl is full, you take the next one."
+ },
+ {
+  "i": 39,
+  "img": "14",
+  "card": "",
+  "text": "So here you are. And he can't run. You ask him, why did you say I was nobody? He opens his mouth to make a joke. And nothing comes out."
+ },
+ {
+  "i": 40,
+  "img": "14",
+  "card": "",
+  "text": "Then he says, that night, they took three of my children. They asked me about the last one. I had one second. So I told the best lie of my life."
+ },
+ {
+  "i": 41,
+  "img": "14",
+  "card": "",
+  "text": "If I said your name, they would come back. So I said nobody. A thousand times. And every time, it meant, please. Not this one."
+ },
+ {
+  "i": 42,
+  "img": "14",
+  "card": "",
+  "text": "You ask him, was any of it true? And your mom looks at him. She looks for a long time. She says, he isn't lying."
+ },
+ {
+  "i": 43,
+  "img": "15",
+  "card": "AGE 18",
+  "text": "Age eighteen. You walk into Asgard, alone, right up to the throne. You say, I want to make a bet with the wisest god in the world."
+ },
+ {
+  "i": 44,
+  "img": "15",
+  "card": "",
+  "text": "If somebody has fooled you, for years, right in front of your face, you let my father go. And you give my family back. Odin laughs. He says, nobody can fool me."
+ },
+ {
+  "i": 45,
+  "img": "15",
+  "card": "",
+  "text": "And you smile. It's your dad's smile. You say, that's right. Nobody did. I ate at your table for ten years. You took all of Loki's children. You missed one."
+ },
+ {
+  "i": 46,
+  "img": "15",
+  "card": "",
+  "text": "It's so quiet that you can hear the ravens blink. Odin looks at your red hair. He looks at your green eyes. And you watch the wisest god in the world do the math."
+ },
+ {
+  "i": 47,
+  "img": "16",
+  "card": "",
+  "text": "Then he starts to laugh. He laughs until he has to hold on to his chair. And a god can't break a bet. So the chains fall off."
+ },
+ {
+  "i": 48,
+  "img": "16",
+  "card": "",
+  "text": "He asks you, what about the prophecy? And you say, did anybody ever try inviting them to dinner?"
+ },
+ {
+  "i": 49,
+  "img": "17",
+  "card": "",
+  "text": "So they do. Fenrir gets the whole left side of the room. Hel brings soup. It's still cold. Jory puts his head in through the window. Thor wears the dress. Nobody asked him to."
+ },
+ {
+  "i": 50,
+  "img": "17",
+  "card": "",
+  "text": "The world doesn't end. The prophecy only needed one thing. For them to be alone."
+ },
+ {
+  "i": 51,
+  "img": "17",
+  "card": "",
+  "text": "Then Dad stands up on the table. Everybody groans. But he isn't joking. He puts his hand on your shoulder, and his voice breaks. He says, everyone. This is my child."
+ },
+ {
+  "i": 52,
+  "img": "02",
+  "card": "",
+  "text": "He still lies about everything else. The weather. The soup. Your left shoe. But when he says he's proud of you, Mom doesn't even look up. She doesn't have to check."
+ },
+ {
+  "i": 53,
+  "img": "17",
+  "card": "rating:5",
+  "text": "He was a liar, and a thief, and, one time, a horse. But the biggest lie he ever told, he told for you. Dad rating, five stars."
+ },
+ {
+  "i": 54,
+  "img": "02",
+  "card": "end",
+  "text": "That was your entire life as the child of Loki. So who should be your parent next? Thor? Anubis? Tell me in the comments. And I'll see you in your next life."
+ }
+]

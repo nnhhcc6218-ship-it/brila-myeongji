@@ -331,6 +331,31 @@
    "uploaded_at": "2026-12-29"
   },
   {
+   "id": "ep07",
+   "status": "queued",
+   "file": "ep07-loki/TenMinuteLives_EP07_Loki.mp4",
+   "thumb": "ep07-loki/thumb.png",
+   "title": "What If Loki Was Your Dad? (Your Entire Life)",
+   "description": "What if your dad was Loki, the god of tricks and lies?\nAn eight-legged babysitter, a left shoe that was your father, and Thor in a wedding dress... and one word he called you every single day. Nobody.\nLive your entire life as Loki's kid, in under 10 minutes.\n\nWho should be your parent next? Thor? Anubis? Tell me in the comments 👇\n\n0:00 Three monsters by your crib\n0:41 Age 0 — The eight-legged babysitter\n1:13 Age 3 — Hide and seek with a shapeshifter\n1:44 Age 5 — Odin at the door\n2:31 Age 6 — \"Nobody\"\n3:03 Age 8 — Thor's wedding\n3:49 Age 10 — Fenrir's island\n4:25 Your brother, the sea serpent\n4:48 Age 13 — Soup with the queen of the dead\n5:22 Age 15 — \"Are you ashamed of me?\"\n5:57 Age 16 — The god of lies tells the truth\n6:38 The cave\n7:38 Age 18 — A bet with Odin\n8:42 The family dinner\n\n#NorseMythology #Loki #Fenrir #WhatIf #TenMinuteLives",
+   "tags": [
+    "norse mythology",
+    "loki",
+    "fenrir",
+    "odin",
+    "thor",
+    "jormungandr",
+    "hel",
+    "ragnarok",
+    "what if",
+    "mythology explained",
+    "ten minute lives",
+    "animated story",
+    "your life as",
+    "loki story"
+   ],
+   "publish_at": "2027-01-06T05:00:00+09:00"
+  },
+  {
    "id": "ep03-S3",
    "status": "queued",
    "file": "ep03-medusa/shorts/M3_perseus.mp4",
@@ -489,6 +514,71 @@
     "ten minute lives"
    ],
    "publish_at": "2027-01-19T09:00:00+09:00"
+  },
+  {
+   "id": "ep06-S1",
+   "status": "queued",
+   "file": "ep06-ares/shorts/R1_chicken.mp4",
+   "title": "The God of War's Kid Hugs Chickens #shorts",
+   "description": "Dad gave you your first sword. By the end of the week you had eleven chickens and zero victories.\nWatch your entire life as the child of Ares on the channel: What If Ares Was Your Dad?\n\n#shorts #GreekMythology #Ares",
+   "tags": [
+    "shorts",
+    "greek mythology",
+    "ares",
+    "god of war",
+    "what if",
+    "ten minute lives"
+   ],
+   "publish_at": "2027-01-20T09:00:00+09:00"
+  },
+  {
+   "id": "ep06-S2",
+   "status": "queued",
+   "file": "ep06-ares/shorts/R2_jar.mp4",
+   "title": "Why Ares Never Turns Off the Lights #shorts",
+   "description": "You found a bronze jar in Dad's tent. Then you saw where the scratches were.\nWatch your entire life as the child of Ares on the channel: What If Ares Was Your Dad?\n\n#shorts #GreekMythology #Ares",
+   "tags": [
+    "shorts",
+    "greek mythology",
+    "ares",
+    "ares story",
+    "what if",
+    "ten minute lives"
+   ],
+   "publish_at": "2027-01-22T09:00:00+09:00"
+  },
+  {
+   "id": "ep06-S3",
+   "status": "queued",
+   "file": "ep06-ares/shorts/R3_knot.mp4",
+   "title": "The Day Ares Said It Hurts #shorts",
+   "description": "A scream as loud as ten thousand men. And nobody was coming. So you came.\nWatch your entire life as the child of Ares on the channel: What If Ares Was Your Dad?\n\n#shorts #GreekMythology #Ares #TrojanWar",
+   "tags": [
+    "shorts",
+    "greek mythology",
+    "ares",
+    "trojan war",
+    "what if",
+    "ten minute lives"
+   ],
+   "publish_at": "2027-01-23T09:00:00+09:00"
+  },
+  {
+   "id": "ep06-S4",
+   "status": "queued",
+   "file": "ep06-ares/shorts/R4_gohome.mp4",
+   "title": "My Dad Stopped a War With Two Words #shorts",
+   "description": "Two armies. Two kings. And one kid standing in the middle.\nWatch your entire life as the child of Ares on the channel: What If Ares Was Your Dad?\n\n#shorts #GreekMythology #Ares",
+   "tags": [
+    "shorts",
+    "greek mythology",
+    "ares",
+    "god of war",
+    "what if",
+    "ten minute lives"
+   ],
+   "publish_at": "2027-01-26T09:00:00+09:00"
   }
- ]
+ ],
+ "_limit_note": "2026-12-30: Windsor free plan now allows 1 YouTube upload per WEEK (resets Monday 00:00 PT = 17:00 KST). Until the owner picks another method, the long-form goes first in the queue and Shorts are uploaded by the owner by hand."
 }
